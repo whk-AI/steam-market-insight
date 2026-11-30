@@ -17,6 +17,16 @@ FILES = {
     "online": ROOT / "data/online.json",
     "newReleases": ROOT / "data/new_releases.json",
     "model": ROOT / "data/ml/model.json",
+    # 2026-11-25 新增：为四张新图与查询页准备的派生数据
+    "typeStack": ROOT / "data/market/type_stack.json",
+    "repMatrix": ROOT / "data/market/rep_matrix.json",
+    "devTop": ROOT / "data/market/dev_top.json",
+    "platformShare": ROOT / "data/market/platform_share.json",
+    "yearRating": ROOT / "data/market/year_rating.json",
+    "repPoints": ROOT / "data/market/rep_points.json",
+    "repTop": ROOT / "data/market/rep_top.json",
+    "tagCloud": ROOT / "data/market/tag_cloud.json",
+    "archiveEnrich": ROOT / "data/market/archive_enrich.json",
 }
 
 

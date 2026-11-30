@@ -135,6 +135,17 @@ const server = http.createServer((req, res) => {
   if (pathname === '/api/market/agg') return sendJson(res, 'market/market_agg.json');
   if (pathname === '/api/market/reviews') return sendJson(res, 'market/reviews_enriched.json');
   if (pathname === '/api/market/top500') return sendJson(res, 'market/top500.json');
+  // 2026-11-25 新增：四张图与查询页的派生数据
+  if (pathname === '/api/market/type-stack') return sendJson(res, 'market/type_stack.json');
+  if (pathname === '/api/market/year-rating') return sendJson(res, 'market/year_rating.json');
+  if (pathname === '/api/market/platform-share') return sendJson(res, 'market/platform_share.json');
+  if (pathname === '/api/market/rep-matrix') return sendJson(res, 'market/rep_matrix.json');
+  if (pathname === '/api/market/dev-top') return sendJson(res, 'market/dev_top.json');
+  if (pathname === '/api/market/reviews-detail') return sendJson(res, 'market/reviews_detail.json');
+  if (pathname === '/api/market/rep-points') return sendJson(res, 'market/rep_points.json');
+  if (pathname === '/api/market/rep-top') return sendJson(res, 'market/rep_top.json');
+  if (pathname === '/api/market/tag-cloud') return sendJson(res, 'market/tag_cloud.json');
+  if (pathname === '/api/market/archive-enrich') return sendJson(res, 'market/archive_enrich.json');
 
   // ---- 静态文件 ----
   sendStaticFile(req, res, pathname === '/' ? '/index.html' : pathname);

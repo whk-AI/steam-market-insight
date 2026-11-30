@@ -29,24 +29,25 @@
   <div class="pointer-ring" id="pointer-ring" aria-hidden="true"></div>
 
   <div class="boot" id="boot">
+    <canvas class="boot__canvas" id="boot-canvas" aria-label="可拖动旋转的 Steam 数据世界 3D 场景"></canvas>
     <video class="boot__video" id="boot-video" autoplay muted playsinline preload="auto" poster="assets/intro/poster.jpg" aria-hidden="true">
       <source src="assets/intro/steam-archive-intro.mp4" type="video/mp4">
     </video>
     <div class="boot__scrim" aria-hidden="true"></div>
     <div class="boot__card">
       <img class="boot__logo" src="assets/steam-logo.png" alt="Steam">
-      <p class="boot__eyebrow">STEAM MARKET OBSERVATORY · 2010—2025</p>
-      <h1>十八年，<span>150,279 个世界</span></h1>
-      <p class="boot__desc">从 2010 年的 240 款，到 2025 年的 17,876 款。先穿过四道门，再看供给、价格与注意力。</p>
+      <p class="boot__eyebrow">STEAM MARKET OBSERVATORY · 2010—2024</p>
+      <h1>十八年，<span>155,372 个世界</span></h1>
+      <p class="boot__desc">从 2010 年的 240 款，到 2024 年的 20,203 款。先穿过四道门，再看供给、价格与注意力。</p>
       <button class="boot__enter" id="enter-hall" type="button"><span>进入数据世界</span><i>→</i></button>
-      <p class="boot__hint" id="boot-hint">正在读取全量快照…</p>
+      <p class="boot__hint" id="boot-hint">拖动旋转 · 滚轮向下 ↓ 滑到底</p>
     </div>
   </div>
 
   <header class="topbar">
     <a class="brand" href="#top" aria-label="回到大厅">
       <img class="brand__logo" src="assets/steam-logo.png" alt="">
-      <span class="brand__text"><b>STEAM 市场观察</b><small>MARKET OBSERVATORY · 150,279 GAMES</small></span>
+      <span class="brand__text"><b>STEAM 市场观察</b><small>MARKET OBSERVATORY · 155,372 GAMES</small></span>
     </a>
     <nav class="topnav" aria-label="页面导航">
       <a href="#brief" class="is-active">摘要</a>
@@ -71,7 +72,7 @@
   <main id="top">
     <section class="brief" id="brief" data-wing="brief">
       <div class="brief__inner">
-        <p class="eyebrow">00 / 研究摘要 · 2010—2024 全量 · 150,279 款游戏</p>
+        <p class="eyebrow">00 / 研究摘要 · 2010—2024 全量 · 155,372 款游戏</p>
         <h1>先把结论说完，<span>五组数字跟上</span></h1>
         <p class="brief__lead">这不是游戏榜单，是把 Steam 十五年的供给、类型、价格和口碑拆开算一遍。先给结论，后面每一节给证据、口径和限制。</p>
         <p class="brief__thesis"><b>一句话结论</b> 供给 15 年涨 <a class="thesis-link" href="#cycle">84 倍</a>，从 240 款到 20,203
@@ -87,20 +88,20 @@
           <article class="finding">
             <span class="finding__no">02 / OVERLAP</span>
             <h3>独立是重叠中心</h3>
-            <b>45,373</b>
-            <p>独立 × 动作 45,373 款，独立 × 冒险 45,099，独立 × 休闲 45,098。独立不算一个品类，它是大多数游戏的共同底色，所以按类型切市场，切出来的块必然重叠。</p>
+            <b>46,390</b>
+            <p>独立 × 动作 46,390 款，独立 × 冒险 46,149，独立 × 休闲 46,730。独立不算一个品类，它是大多数游戏的共同底色，所以按类型切市场，切出来的块必然重叠。</p>
           </article>
           <article class="finding">
             <span class="finding__no">03 / PRICE</span>
             <h3>免费把均价拉平</h3>
-            <b>$5.26</b>
-            <p>全样本均价，一半游戏不到 $2。免费 18,994 款把均值拽了下来；只看付费的 9 万款，中位数也只有 $4.99。低价是常态，不是促销。</p>
+            <b>$5.22</b>
+            <p>全样本均价，一半游戏不到 $2。免费 20,544 款把均值拽了下来；只看付费的 9.4 万款，中位数也只有 $4.99。低价是常态，不是促销。</p>
           </article>
           <article class="finding">
             <span class="finding__no">04 / REPUTATION</span>
             <h3>高分不稀缺</h3>
-            <b>21.2%</b>
-            <p>1,964 款口碑样本里 416 款 S 级（好评率 ≥95%），占 21.2%。样本本身按推荐数取头部，S 级还这么多，说明真正稀缺的不是高分，是“高分且评价量足够大”。</p>
+            <b>4.9%</b>
+            <p>全量 155,372 款里，只有 7,665 款（4.9%）站到 S 级（≥95%），跨过 85 分的合计 14.9%；另有 98,888 款（63.6%）连 10 条评论都没攒到。高分稀缺，被看见更稀缺。</p>
           </article>
           <article class="finding">
             <span class="finding__no">05 / ATTENTION</span>
@@ -111,7 +112,7 @@
         </div>
         <div class="brief__quality">
           <span><b>口径</b> 全量 archive 快照 · 价格统一 USD</span>
-          <span><b>口碑</b> 1,964 款 / 150,279 = 1.3%，按推荐数选取，覆盖 85.8% 推荐量</span>
+          <span><b>口碑</b> 全量 155,372 款为分母，其中 56,484 款可评级（36.4%），覆盖 98.3% 推荐量</span>
           <span><b>类型</b> 一款游戏可属于多个大类，数量可重叠</span>
           <span><b>实时</b> <span id="brief-live">正在读取实时快照…</span></span>
         </div>
@@ -124,14 +125,14 @@
         <div class="hall__glow hall__glow--left"></div>
         <div class="hall__glow hall__glow--right"></div>
         <div class="hall__header">
-          <p class="eyebrow">01 / 类型版图 · 141,409 款有主类型</p>
+          <p class="eyebrow">01 / 类型版图 · 146,498 款有主类型</p>
           <h2>十个类型，<span>挤在同一块地上</span></h2>
-          <p class="hall__sub">150,279 款游戏按主类型分到十个大类，但类别之间大量重叠：独立同时是动作、冒险、休闲的共同底座。悬停看它和谁共享同一批游戏，点开看类型档案。</p>
+          <p class="hall__sub">155,372 款游戏按主类型分到十个大类，但类别之间大量重叠：独立同时是动作、冒险、休闲的共同底座。悬停看它和谁共享同一批游戏，点开看类型档案。</p>
         </div>
         <div class="hall__stats">
-          <span><b id="hall-total">150,279</b> 款游戏</span>
+          <span><b id="hall-total">155,372</b> 款游戏</span>
           <span><b id="hall-types">10</b> 个类型角色</span>
-          <span><b id="hall-reviewed">1,964</b> 款口碑样本</span>
+          <span><b id="hall-reviewed">56,484</b> / 155,372 款可评级</span>
         </div>
         <p class="hall__links-note">线 = 同一款游戏同时属于两个大类 · 悬停角色看它的关系网</p>
         <div class="hall-toggle" role="group" aria-label="类型关系视图">
@@ -208,7 +209,7 @@
         <p class="hall__hint"><span>HOVER 点亮</span><span>CLICK 翻档案</span><span>CLICK 地面 涟漪</span><span>SCROLL 往下读</span>
         </p>
         <p class="read-note">
-          关系网里最粗的三条线是动作—独立（45,373）、冒险—独立（45,099）、休闲—独立（45,098）。独立不是一个小众孤岛，它更像连接动作、冒险、休闲的公共层。为什么会这样？因为 Steam
+          关系网里最粗的三条线是动作—独立（46,390）、冒险—独立（46,149）、休闲—独立（46,730）。独立不是一个小众孤岛，它更像连接动作、冒险、休闲的公共层。为什么会这样？因为 Steam
           的标签不排他：一款游戏能同时挂 Action 和 Indie，发行商也乐意多挂几个换曝光。三个最大的类型都通过“独立”连在一起，重叠率自然高——所谓“十个类型”，其实是同一批游戏的不同切法。</p>
       </div>
     </section>
@@ -218,7 +219,7 @@
         <p class="eyebrow">02 / 类型生命周期 · 2010—2024</p>
         <h2>总量涨 84 倍，<span>但没有一个类型涨得一样快</span></h2>
         <p>把十个类型放回时间轴：同一段十五年，独立多出 12,702 款（绝对增量最大），策略只涨 58.7 倍（最慢）；免费开玩从 7 款涨到 3,158 款，倍数最高但基数太小。颜色越亮，当年该类型上架越多。</p>
-        <p class="wing__note">口径：按上架年份统计；一款游戏可属于多个类型，数量可重叠；2026 年样本不完整，不进入矩阵。</p>
+        <p class="wing__note">口径：2010—2024，按上架年份统计；一款游戏可属于多个类型，数量可重叠。2025 年 10 月起源数据只剩已公布日期的新作，属部分快照，2026 同样不完整，两者都不进矩阵。</p>
       </div>
       <p class="wing__takeaway"><b>结论</b> 十五年新增的 53,407 款里，独立 +12,702（23.8%）、休闲 +8,312（15.6%）、冒险 +7,219（13.5%），三个拿走
         52.9%。这不是巧合：独立是发行方式不是玩法，能叠在任何类型上；休闲和冒险对美术和动效的要求最低，小团队做得起。反过来，策略只涨 58.7 倍、竞速 +645 款、体育 +684 款——不是没人做，是策略的数值和 AI
@@ -238,6 +239,25 @@
       </div>
       <p class="read-note">这张矩阵别只看颜色深浅，要看斜率在哪一年突然变陡。独立在 2014 年之后明显变陡——那不是独立突然变火，是 Steam
         取消排队审核、改成自助上架，把发行门槛整个拿掉了。看自己那个类型的那一格，比看总量靠谱。</p>
+
+      <div class="cycle__extra">
+        <div class="chart-card">
+          <div class="chart-card__head"><span>STACKED AREA · 2010—2024</span><b>类型演变：每年上架款的构成</b></div>
+          <div class="chart chart--wide" id="cycle-stack"></div>
+          <p class="chart-card__note" id="cycle-stack-note">加载中…</p>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__head"><span>RATING BY YEAR · 56,484 样本</span><b>年度平均好评率</b></div>
+          <div class="chart chart--wide" id="cycle-rating"></div>
+          <p class="chart-card__note" id="cycle-rating-note">加载中…</p>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__head"><span>PLATFORM · 全量 155,372 款</span><b>平台支持占比</b></div>
+          <div class="chart chart--wide" id="platform-share"></div>
+          <p class="chart-card__note" id="platform-share-note">加载中…</p>
+        </div>
+      </div>
+      <p class="wing__note">口径：堆叠图按当年各类型上架款数累加，与 03 节年度上架量对齐；年度好评率统计全量 56,484 款有真实好评率的游戏（评论 ≥10 条），2025/2026 快照好评率未稳定，不进曲线。</p>
     </section>
 
     <section class="wing wing--season" id="season" data-wing="season">
@@ -245,7 +265,7 @@
         <p class="eyebrow">03 / 供给曲线 · 2010—2024</p>
         <h2>从 240 到 20,203：<span>十五年涨了 84 倍</span></h2>
         <p>按发行年份回看全量快照。爆款 = 当年推荐数 ≥ 1000 的游戏；均价为当年有价游戏均价。2024 年是样本内的峰值。</p>
-        <p class="wing__note">口径：2010—2024；缺失发行年的 34,502 款不进曲线；2025 及之后不纳入趋势。</p>
+        <p class="wing__note">口径：2010—2024；缺失发行年的 34,502 款不进曲线；2025 为部分快照、2026 未完整，不计入趋势。</p>
       </div>
       <p class="wing__takeaway"><b>结论</b> 十五年，年上架量从 240 涨到 20,203 款。三次加速各有原因：2014 年一年从 464 跳到 1,515（3.3 倍），是 2013 年取消
         Greenlight 排队、改自助上架后滞后一年放量；2017 年 +1,785，是 PUBG 把大逃杀推成主流、多人竞技从边缘变主流；2020 年 +1,537，居家把游戏时间拉长。2021—2024
@@ -281,40 +301,38 @@
           <div class="season__bars" id="season-bars"></div>
         </div>
       </div>
-      <p class="read-note">为什么不把 2025 画进来：2025 上架 17,876 款，是 2024 的 88%；但推荐量只有 342 万，是 2024 的 41%；评论量只有 200 万，是 2024 的
-        24.5%。上架量掉 12%，热度掉 59%——这不是市场变冷，是时间不够。2024 那 20,203 款攒了一整年的推荐和评论，2025 的只攒了不到一年。两种口径放在一条线上，会把“还没攒够”读成“没人玩”。
+      <p class="read-note">为什么不把 2025 画进来：2025 上架 21,935 款，比 2024 还多约 9%；但推荐量只有 342 万，是 2024 的 41%；评论量只有 200 万，是 2024 的
+        24.5%。上架没少，热度却掉了近六成——这不是市场变冷，是时间不够。2024 那 20,203 款攒了一整年的推荐和评论，2025 的只攒了不到一年。两种口径放在一条线上，会把“还没攒够”读成“没人玩”。
       </p>
     </section>
 
     <section class="wing wing--price" id="price" data-wing="price">
       <div class="wing__head">
         <p class="eyebrow">04 / 价格分层 · USD 快照</p>
-        <h2>$5.26 的均价，<span>是低价堆出来的</span></h2>
-        <p>全样本均价 <b>$5.26</b>、中位数 $1.99；只看付费游戏，均价 <b>$8.75</b>、中位数 <b>$4.99</b>。价格在这份数据里是进场门槛，不是质量信号。
+        <h2>$5.22 的均价，<span>是低价堆出来的</span></h2>
+        <p>全样本均价 <b>$5.22</b>、中位数 $1.99；只看付费游戏，均价 <b>$8.64</b>、中位数 <b>$4.99</b>。价格在这份数据里是进场门槛，不是质量信号。</p>
         </p>
       </div>
-      <p class="wing__takeaway"><b>结论</b> 全样本均价 $5.26，付费也只 $8.75。价格带极端偏左：1–30 美元 88,168 款，是 31 美元以上（2,143 款）的 41 倍；60
-        美元以上只有 407 款。这个形状说明 Steam 的定价不是“按质量标价”，是“按曝光算账”——低价是进场门票。那 400 多款 60 美元以上基本靠 IP 或大厂背书，中小团队没有这个议价权。</p>
+      <p class="wing__takeaway"><b>结论</b> 全样本均价 $5.22，付费也只 $8.64。价格带极端偏左：1–30 美元 91,667 款，是 31 美元以上（2,187 款）的 42 倍；60
+        美元以上只有 420 款。这个形状说明 Steam 的定价不是“按质量标价”，是“按曝光算账”——低价是进场门票。那 400 多款 60 美元以上基本靠 IP 或大厂背书，中小团队没有这个议价权。</p>
       <div class="price__stats">
-        <div><span>全样本均价</span><b>$5.26</b><small>含 0 元 / 未定价</small></div>
-        <div><span>付费中位数</span><b>$4.99</b><small>90,311 款有价</small></div>
-        <div><span>免费游戏</span><b>18,994</b><small>占全量 12.6%</small></div>
-        <div><span>口碑差</span><b>10.6</b><small>免费 76.3（36 款）/ 付费 87.0（1,928 款）</small></div>
+        <div><span>全样本均价</span><b>$5.22</b><small>含 0 元 / 未定价</small></div>
+        <div><span>付费中位数</span><b>$4.99</b><small>93,854 款有价</small></div>
+        <div><span>免费游戏</span><b>20,544</b><small>占全量 13.2%</small></div>
+        <div><span>口碑差</span><b>1.3</b><small>可评级里：免费 76.1（6,623 款）/ 付费 77.4（49,861 款）</small></div>
       </div>
       <div class="price__grid">
         <div class="chart-card">
-          <div class="chart-card__head"><span>PRICE BANDS · 全量</span><b>价格带分布（150,279 款）</b></div>
+          <div class="chart-card__head"><span>PRICE BANDS · 全量</span><b>价格带分布（155,372 款）</b></div>
           <div class="chart chart--price" id="price-bands"></div>
         </div>
         <div class="chart-card">
-          <div class="chart-card__head"><span>TYPE × PRICE</span><b>全量均价 vs 样本好评率</b></div>
+          <div class="chart-card__head"><span>TYPE × PRICE</span><b>全量均价 vs 全量口碑均分</b></div>
           <div class="chart chart--price" id="price-type"></div>
         </div>
       </div>
-      <p class="read-note">这张图横着读：同一个价格带里，点的上下分布有多宽，就是同类游戏的口碑差多少。免费那 36 款几乎全挤在 100
-        分附近——不是免费都做得好，是能按推荐数挤进头部的免费游戏本来就少而精。所以那 36 个点别当结论看，当异常样本看。</p>
-      <p class="price__note">左图是全量 150,279 款；右图横轴（均价）和点的大小（游戏数）也是全量，<b>只有纵轴（好评率）只覆盖 1,964 款</b>——因为整个 15 万里只有 1.31%
-        有这一列。</p>
+      <p class="read-note">这张图横着读：同一价位里，点上下散布有多宽，就是同价位口碑差多少。全量 56,484 款看下来，免费 6,623 款均分 76.1、付费 49,861 款均分 77.4，只差 1.3 分——<b>免费不等于差评，付费也没买到口碑</b>。价格是曝光门票，不是质量标签。</p>
+      <p class="price__note">左图是全量 155,372 款；右图横轴（均价）、点的大小（游戏数）、纵轴（口碑均分）全部换成全量口径——纵轴口径是 56,484 款里有真实好评率（评论 ≥10 条）的部分，占全量 36.4%。</p>
     </section>
 
     <section class="wing wing--arena" id="arena" data-wing="arena">
@@ -323,7 +341,7 @@
           <p class="eyebrow">05 / 实时切片 · TOP 10</p>
           <h2>这一刻，<span>前 3 名拿走了大半</span></h2>
           <p id="arena-intro">只统计 Steam 实时在线 TOP10，不叫“平台总在线”；这是最近一次抓取的快照。</p>
-          <p class="wing__note">口径：TOP10 为快照，不是当日实时；不能外推为“Steam 全平台在线”。</p>
+          <p class="wing__note">口径：TOP10 为快照；页面每 60 秒重新拉取一次，变化的名次与在线人数会高亮，抓取失败时保留旧快照并标注“未更新”。</p>
         </div>
         <div class="live-stamp"><span class="status-dot"></span><b>LIVE</b><span id="arena-updated">—</span></div>
       </div>
@@ -341,39 +359,36 @@
 
     <section class="wing wing--newreleases" id="newreleases" data-wing="newreleases">
       <div class="wing__head">
-        <p class="eyebrow">05B / 上周新游 · 11.09—11.15</p>
-        <h2>上周 10 款新游，<span>挤在同一天上线</span></h2>
-        <p>按 Steam Store 上线日期倒序，取 11 月 9–15 日窗口内最新上线的 10 款；这是“上线窗口”，不是下载量榜。</p>
+        <p class="eyebrow">05B / 新游窗口 · 11.09—11.15 快照</p>
+        <h2>窗口内 10 款新游，<span>都落在 11 月 15 日</span></h2>
+        <p>按 Steam Store 上线日期倒序，取 11 月 9–15 日窗口内最新上线的 10 款；这是“上线窗口”，不是下载量榜。快照抓于 11 月 16 日，之后的新游不在本表。</p>
         <p class="wing__note">口径：Steam 不公开下载量；本页只给 Steam 商店下载入口，不拿评价数/在线数冒充下载量。</p>
       </div>
-      <p class="wing__takeaway"><b>结论</b> 10 款新游都挤在 11 月 15 日上线。Steam
-        不公开下载量，这个窗口里不存在“谁下载最多”的可比数据，能确认的只有上线时点和商店入口。所谓“新游榜”本身就是伪命题：没有下载量，就没有真榜。</p>
+      <p class="wing__takeaway"><b>结论</b> 这个窗口里最新的 10 款都落在 11 月 15 日——只能说明当天是上架高峰，
+        不能说明游戏质量或销量。Steam 不公开下载量，窗口里不存在“谁下载最多”的可比数据，能确认的只有上线时点和商店入口。所谓“新游榜”本身就是伪命题：没有下载量，就没有真榜。</p>
       <div class="new-release">
         <div class="new-release__row new-release__row--head">
           <span>#</span><span>上线</span><span>游戏</span><span>来源 / 下载</span>
         </div>
         <div id="new-release-list"></div>
       </div>
-      <p class="read-note" id="new-release-note">正在读取上周新游快照。</p>
+      <p class="read-note" id="new-release-note">正在读取新游快照（11.09—11.15）。</p>
     </section>
 
     <section class="wing wing--reputation" id="reputation" data-wing="reputation">
       <div class="wing__head">
-        <p class="eyebrow">06 / 口碑分层 · 1,964 款有效样本</p>
-        <h2>2,000 款头部里，<span>85 分只是及格线</span></h2>
-        <p>底层数据没有评论；我们从公开 Steam 数据集里按“推荐数前 2,000”逐个匹配，1,964 款拿到了真实好评/差评计数。它们占款数 1.3%，却覆盖全站 85.8% 的推荐量——这是“头部口碑”，不是“Steam
-          整体口碑”。</p>
-        <p class="wing__note">口径：1,964 / 150,279 = 1.3%。按推荐数取前 2,000 款，缺的 36 款留空、不编数；为什么拿不到，写在下面名单旁边。</p>
+        <p class="eyebrow">06 / 口碑分层 · 全量 155,372 款</p>
+        <h2>155,372 款里，<span>只有 36% 说得上口碑</span></h2>
+        <p>这一节的分母是<b>全量 155,372 款</b>，不是抽出来的样本。其中 <b>56,484 款</b>（36.4%）能从 Fronk 的 2026-09-08 快照拿到真实好评/差评计数、且评论 ≥10 条，能分 S/A/B/C；剩下 <b>98,888 款</b>（63.6%）评论不足 10 条，没有可信好评率，单列“无评级”，不硬凑分数。</p>
+        <p class="wing__note">口径：全部数字以 155,372 为分母；好评率 = 好评 /（好评 + 差评）；少于 10 条评论的好评率波动太大，不参与分档。可评级那 56,484 款与旧的 1,964 款头部样本同源，交集 1,952 款逐款误差 0 分。</p>
       </div>
-      <p class="wing__takeaway"><b>结论</b> 416 款 S 级（≥95%）占 21.2%，917 款 A 级（85–95%）占 46.7%，C 级（&lt;70%）只有 153 款占
-        7.8%，中间厚、两头薄。形状是被取样方式决定的：按推荐数取前 2,000，先筛掉了没人玩的，剩下的都被市场验证过，低分天然少。所以 21.2% 这个 S 级占比不能往回推全量——150,279 款里的真实 S
-        级比例一定低得多。</p>
+      <p class="wing__takeaway"><b>结论</b> 155,372 款里，S 级 7,665 款只占 <b>4.9%</b>，A 级 15,607 款占 10.0%，B 级 17,040 款占 11.0%，C 级 16,172 款占 10.4%——跨过 85 分的合计只有 <b>14.9%</b>。剩下的 <b>63.6% 连 10 条评论都没攒到</b>，不是差评，是没被看见。所以真正稀缺的不是高分，是“有人评”；旧 1,964 头部样本里 S 级占 21.2% 的那个数，只代表头部。</p>
       <div class="reputation">
         <div class="grades" id="rep-grades"></div>
-        <p class="grades-note">好评率来自 1,964 款真实评价样本；点击 S/A/B/C 切换榜单。</p>
+        <p class="grades-note">全量 155,372 款里 56,484 款可评级；点击 S/A/B/C 切换榜单，右侧「—」是评论不足 10 条、不参与分档的 98,888 款。</p>
         <div class="reputation__grid">
           <div class="reputation__cloud-wrap">
-            <p class="cloud-note">词云统计全量 150,279 款的关键词标签；右侧 S/A/B/C 只统计这 1,964 款。</p>
+            <p class="cloud-note">词云面积 = 全量 155,372 款里带这个标签的款数，颜色 = 有口碑的样本里该标签的均分（青→琥珀 = 低→高）。</p>
             <div class="chart chart--cloud" id="rep-cloud"></div>
             <div class="tag-pills" id="tag-pills"></div>
             <p class="tag-result" id="tag-result">点击词条，看看这个标签下有哪些游戏。</p>
@@ -381,13 +396,127 @@
           <div class="rep-list" id="rep-list"></div>
         </div>
       </div>
-      <p class="read-note">右边榜单按评价数排，不是按分数排。想找“小而好”的，挑分数 90% 以上、评价数 1 万出头的；想找“公认好”的，挑分数 90% 以上、评价数 5
+      <p class="read-note">右边榜单按推荐数排，不是按分数排：先挑出这个档位里真正有人玩的，再看分数。想找“小而好”的，挑分数 90% 以上、推荐数 1 万出头的；想找“公认好”的，挑分数 90% 以上、推荐数 5
         万以上的。两个条件都占的有多少，自己在榜里数一遍——那才是高分和热度同时成立的全部存量。</p>
+
+      <div class="reputation__extra">
+        <div class="chart-card">
+          <div class="chart-card__head"><span>TYPE × RATING · 155,372 款</span><b>类型 × 好评率：连“无评级”一起算</b></div>
+          <div class="chart chart--wide" id="rep-matrix"></div>
+          <p class="chart-card__note" id="rep-matrix-note">加载中…</p>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__head"><span>STUDIO TOP 10</span><b>口碑最佳开发商</b></div>
+          <div class="dev-top" id="dev-top"></div>
+          <p class="chart-card__note" id="dev-top-note">加载中…</p>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__head"><span>PRICE × RATING · 全量付费</span><b>价格 × 好评率：贵的并不更好</b></div>
+          <div class="chart chart--wide" id="rep-scatter"></div>
+          <p class="chart-card__note" id="rep-scatter-note">加载中…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wing wing--archive" id="archive" data-wing="archive">
+      <div class="wing__head">
+        <p class="eyebrow">07 / 可查坐标 · TOP 500</p>
+        <h2>把 155,372 款游戏，<span>压成 500 个坐标</span></h2>
+        <p>按推荐数取前 500；可搜索。原始 15.5 万行不进浏览器，只保留可解释的切片。</p>
+        <p class="wing__note">口径：TOP500 按推荐数排序；不是销量榜，也不是收入榜。好评率与 06 节同源（Fronk 2026-09-08 快照），495 款有数；PEAK、Dune: Awakening、情感反诈模拟器、WUCHANG: Fallen Feathers、Stellar Blade 5 款快照未收录，留「—」不估分。</p>
+      </div>
+      <p class="wing__takeaway"><b>结论</b> TOP500 按推荐数排序，是“被验证过的热门”，不是销量或收入榜。抽代表作品、看类型样本都没问题；拿它代表全量就错——推荐数本身就是头部指标，500
+        款之外的 154,872 款没有这个数，长尾在这张表里是隐形的。</p>
+      <div class="archive">
+        <div class="archive__tools">
+          <input id="archive-search" type="search" placeholder="搜索游戏名 / appid，例如 ELDEN" autocomplete="off">
+          <select id="archive-genre" aria-label="按大类筛选"></select>
+          <select id="archive-platform" aria-label="按平台筛选">
+            <option value="">全部平台</option>
+            <option value="Windows">Windows</option>
+            <option value="Mac">Mac</option>
+            <option value="Linux">Linux</option>
+            <option value="__unknown">未知平台</option>
+          </select>
+          <select id="archive-price" aria-label="按价格区间筛选">
+            <option value="">全部价格</option>
+            <option value="free">免费</option>
+            <option value="0-5">$0–5</option>
+            <option value="5-15">$5–15</option>
+            <option value="15-30">$15–30</option>
+            <option value="30+">$30 以上</option>
+            <option value="unknown">未定价</option>
+          </select>
+          <select id="archive-rating" aria-label="按好评率区间筛选">
+            <option value="">全部好评率</option>
+            <option value="none">无好评率</option>
+            <option value="lt70">低于 70%</option>
+            <option value="70-85">70–85%</option>
+            <option value="85-95">85–95%</option>
+            <option value="ge95">95% 以上</option>
+          </select>
+          <span class="archive-count" id="archive-count">—</span>
+        </div>
+        <div class="archive-detail" id="archive-detail" hidden></div>
+        <div class="archive__table-wrap">
+          <table class="archive__table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>游戏</th>
+                <th>大类</th>
+                <th>年份</th>
+                <th>价格</th>
+                <th>好评率</th>
+                <th>推荐数</th>
+              </tr>
+            </thead>
+            <tbody id="archive-body"></tbody>
+          </table>
+        </div>
+      </div>
+      <p class="read-note">这张表是查坐标用的：输入名字，看它落在哪个格子、离及格线多远。别拿它算全量平均数——它是按推荐数排的前 500，平均分天然高于全量，算出来的数只能代表头部。</p>
+      <p class="wing__note">口径：筛选只在 TOP500 切片内进行（不是全量 155,372 款）；开发商、平台、时长来自 FronkonGames 2026-09-08 快照 join，未命中显示“暂无”。</p>
+    </section>
+
+
+
+    <section class="method" id="method">
+      <p class="eyebrow">08 / METHOD · 数据怎么来的</p>
+      <h2>这份报告的边界，<span>写在这里</span></h2>
+      <p>155,372 款 game 来自 archive 的 applications.csv；价格按快照期汇率折算 USD；小标签由名称和简介关键词推断，不是 Steam 官方用户标签。口碑：好评率来自 FronkonGames 2026-09-08 快照的 positive / negative 计数（CC-BY-4.0），与早期那批 1,964 款 HuggingFace（Z02Z/steam-games-dataset）数据同源，交集 1,952 款逐款误差 0 分。Steam 官方评论接口从 2026 年起对非浏览器请求统一返回首页、商店页也只剩“最近评测 + 当前语言评测”，所以拿不到数的条目一律留空，不估不补。</p>
+      <div class="method__grid">
+        <div class="method__card">
+          <b>供给</b>
+          <p>34,502 款缺发行日，不进年度曲线；2025 及之后不进趋势（原因见 03 节）。</p>
+        </div>
+        <div class="method__card">
+          <b>类型</b>
+          <p>一款游戏可以同时属于多个大类，多标签合计 417,721 次归属，平均一款挂 2.69 个；大厅按主类型只算一次，合计 146,498；另有 8,874 款没有任何大类命中，单列为“未归入”。</p>
+        </div>
+        <div class="method__card">
+          <b>口碑</b>
+          <p>155,372 款为分母：56,484 款（36.4%）评论 ≥10 条、有可信好评率，按 S（≥95）/A（85–95）/B（70–85）/C（&lt;70）分档；其余 98,888 款（63.6%）评论不足 10 条，单列“无评级”，不硬分档。各档占比都是对 155,372 算的。</p>
+          <p class="method__sensitivity" id="sensitivity">正在计算评价数门槛敏感性…</p>
+        </div>
+        <div class="method__card">
+          <b>补充字段</b>
+          <p>开发商、发行商、平台、owners、语言数、DLC、成就、时长来自 FronkonGames 2026-09-08 快照（CC-BY-4.0），按 appid 左连接：全量命中 123,795 款（79.7%），口碑样本命中 56,484 款（100%，开发商字段随同一条记录一起带过来）。join 不到的一律留空，不填默认值；`tags` 在源快照里为空，跟随保持空。</p>
+        </div>
+        <div class="method__card">
+          <b>覆盖口径</b>
+          <p>56,484 款口碑样本的推荐量合计占全站 98.3%（分母 103,364,169，按 <code>rep_matrix.json</code> 现算）。剩下 1.7% 基本落在评论不足 10 条的长尾里。<code>total_reviews</code> 只有这 56,484 款有值，所以评论量占比是 100%，不能拿来当“覆盖全站评论”的证据。</p>
+        </div>
+        <div class="method__card">
+          <b>价格</b>
+          <p>archive 快照价格折算 USD；全样本均价含 0 元/未定价，付费统计只取 price&gt;0；不是当日汇率，也不是首发价。</p>
+        </div>
+      </div>
       <div class="missed" id="missed">
         <div class="missed__head">
-          <p class="eyebrow">查不到名单 · 36 款</p>
-          <p class="missed__why">这 36 款进不了 S/A/B/C 分层。17 款是 2025 年的新游，评论攒不满一年；19 款是 2019—2024
-            年的冷门或成人向作品，讨论本来就少。官方接口和第三方快照对它们一律返回 0，只能留空。</p>
+          <p class="eyebrow">没有好评率的名单 · 36 款</p>
+          <p class="missed__why">推荐数都排在全站前 2,000，但第三方快照里的好评/差评计数是 0，所以它们进不了这 56,484 款的分层：17 款是 2025 年的新游，评论还没攒够；19 款是 2019—2024
+            年的冷门或成人向作品，讨论本来就少。拿不到数就留空，不估不补——这也是分层样本占全量只有 36.4% 的原因之一。</p>
         </div>
         <div class="missed__grid">
           <div class="missed__item" title="Assassin’s Creed Shadows"><b>Assassin’s Creed Shadows</b><span>2025</span>
@@ -440,105 +569,63 @@
           <div class="missed__item" title="Fear &amp; Hunger"><b>Fear &amp; Hunger</b><span>2019</span></div>
         </div>
       </div>
-    </section>
 
-    <section class="wing wing--archive" id="archive" data-wing="archive">
-      <div class="wing__head">
-        <p class="eyebrow">07 / 可查坐标 · TOP 500</p>
-        <h2>把 150,279 款游戏，<span>压成 500 个坐标</span></h2>
-        <p>按推荐数取前 500；可搜索。原始 15 万行不进浏览器，只保留可解释的切片。</p>
-        <p class="wing__note">口径：TOP500 按推荐数排序；不是销量榜，也不是收入榜。</p>
-      </div>
-      <p class="wing__takeaway"><b>结论</b> TOP500 按推荐数排序，是“被验证过的热门”，不是销量或收入榜。抽代表作品、看类型样本都没问题；拿它代表全量就错——推荐数本身就是头部指标，500
-        款之外的 149,779 款没有这个数，长尾在这张表里是隐形的。</p>
-      <div class="archive">
-        <div class="archive__tools">
-          <input id="archive-search" type="search" placeholder="搜索游戏名 / appid，例如 ELDEN" autocomplete="off">
-          <select id="archive-genre" aria-label="按大类筛选"></select>
-          <span class="archive-count" id="archive-count">—</span>
-        </div>
-        <div class="archive__table-wrap">
-          <table class="archive__table">
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>游戏</th>
-                <th>大类</th>
-                <th>年份</th>
-                <th>价格</th>
-                <th>好评率</th>
-                <th>推荐数</th>
-              </tr>
-            </thead>
-            <tbody id="archive-body"></tbody>
-          </table>
-        </div>
-      </div>
-      <p class="read-note">这张表是查坐标用的：输入名字，看它落在哪个格子、离及格线多远。别拿它算全量平均数——它是按推荐数排的前 500，平均分天然高于全量，算出来的数只能代表头部。</p>
-    </section>
-
-
-
-    <section class="method" id="method">
-      <p class="eyebrow">08 / METHOD · 数据怎么来的</p>
-      <h2>这份报告的边界，<span>写在这里</span></h2>
-      <p>150,279 款 game 来自 archive 的 applications.csv；价格按快照期汇率折算 USD；小标签由名称和简介关键词推断，不是 Steam 官方用户标签。口碑：1,964 款好评率里，1,952
-        款来自 HuggingFace 公开数据集（Z02Z/steam-games-dataset，CC-BY-4.0），12 款早期游戏用 SteamSpy 快照补齐。Steam 官方评论接口从 2026
-        年起对非浏览器请求统一返回首页，商店页也只剩“最近评测 + 当前语言评测”，拿不到全语言总评——那 36 款的缺口就是这么来的。</p>
-      <div class="method__grid">
-        <div class="method__card">
-          <b>供给</b>
-          <p>34,502 款缺发行日，不进年度曲线；2025 及之后不进趋势（原因见 03 节）。</p>
-        </div>
-        <div class="method__card">
-          <b>类型</b>
-          <p>一款游戏可以同时属于多个大类，多标签合计 405,388 次归属，平均一款挂 2.70 个；大厅按主类型只算一次，合计 141,409；另有 8,870 款没有任何大类命中，单列为“未归入”。</p>
-        </div>
-        <div class="method__card">
-          <b>口碑</b>
-          <p>1,964 款样本按 Steam 好评率分成 S（≥95）、A（85–95）、B（70–85）、C（&lt;70）；样本不是全量，结论只对样本负责。</p>
-          <p class="method__sensitivity" id="sensitivity">正在计算评价数门槛敏感性…</p>
-        </div>
-        <div class="method__card">
-          <b>价格</b>
-          <p>archive 快照价格折算 USD；全样本均价含 0 元/未定价，付费统计只取 price&gt;0；不是当日汇率，也不是首发价。</p>
-        </div>
-      </div>
-      <p class="method__warning"><b>读之前先记住：</b>这是 150,279 款的 archive 快照 + 1,964 款口碑样本，不是“全网 Steam”；小标签是关键词推断，不是 Steam
+      <p class="method__warning"><b>读之前先记住：</b>这是 155,372 款的 archive 快照 + 56,484 款有真实好评率的全量口碑样本，不是“全网 Steam”；小标签是关键词推断，不是 Steam
         用户标签。所有图表都可以点，所有结论都留着口径。</p>
     </section>
 
     <section class="wing wing--model" id="modellab" data-wing="modellab">
       <div class="wing__head">
-        <p class="eyebrow">09 / MODEL LAB · 回测（信号弱）</p>
-        <h2>只看发售日，<span>它能走到 1,000 条评价吗</span></h2>
-        <p>输入一款游戏的发售时信息，模型输出它在发售后 12 个月内达到 1,000 条评价的概率。训练 2015–2021、验证 2022、测试 2023–2025；不拿今天的评价/折扣当特征。</p>
-        <p class="wing__note">口径：这是“高热度概率”的回测试算，不是销量、收入或爆款预测；概率是样本估计，不是保证，也不是因果。</p>
+        <p class="eyebrow">09 / MODEL LAB · 一个头：近 12 个月热度</p>
+        <h2>一款游戏，<span>还有人在为它写评价吗</span></h2>
+        <p>输入发售时就能知道的信息，模型给出一个判断：近 12 个月评论量能否进入同年发布作品的前 10%（“还有人在玩”）。确实在同一年里横向比，不拿今天的评论量、折扣、在线人数当输入；训练 2015–2021、验证 2022、测试 2023–2025。</p>
+        <p class="wing__note">口径：热度标签是近 12 个月评论量（Steam 逐月直方图 days=365，抓取于 2026-11-20，窗口约 2025-11 至 2026-11），对上线一年内的新作基本等于“首年”。不是销量、收入或爆款预测，概率是样本估计，不是保证，也不是因果。</p>
       </div>
-      <p class="wing__takeaway"><b>结论</b> A0 没有过门槛：测试集 2,341 款里只有 78 款（3.3%）高热度，低于 5% 的正例率下限；PR-AUC 0.049 虽比 3.3%
-        基准略高，但远低于“比基准高 0.05”的预设线（约 0.083）。ROC-AUC 0.653 说明有一点排序信号，但 Top10% 命中只有 4.3%。所以本页只保留“回测/风险排序”演示，不把它包装成可用的爆款预测。
+      <p class="wing__takeaway" id="model-takeaway"><b>结论</b> 换成相对标签 + 开发商历史战绩之后，模型站住了：测试集 2,341 款里 237 款（10.1%）进了同年 P90，
+        模型 PR-AUC 0.269（基准 0.101）、ROC-AUC 0.774、Brier 0.086；取概率最高的 10% 去看，命中率 30.3%，是随机猜（10.1%）的 3.0 倍。
+        对比 A0（0.049 PR-AUC、Top10% 命中 4.3%）是数量级的提升——关键不是换模型，而是换了标签口径和特征。HistGB 离线能到 0.446，但页面只做逻辑回归点积。
+        口碑那个头也训练过，但测试 ROC-AUC 0.58、lift 1.4（PR-AUC 0.321，基准 0.252），区分力太弱，没放到页面上，只在线下记录；长尾头因为逐月曲线被 Steam 限流、样本不足，本轮也不上线。
       </p>
       <div class="model-lab" id="model-lab">
         <form class="model-form" id="model-form">
           <div class="model-presets" id="model-presets" role="group" aria-label="一键试算场景">
             <span class="model-presets__label">一键试一个场景</span>
             <button type="button" data-preset="indie">独立小团队</button>
+            <button type="button" data-preset="veteran">老厂续作</button>
             <button type="button" data-preset="liveops">免费长线</button>
-            <button type="button" data-preset="strategy">策略模拟</button>
           </div>
-          <p class="model-live-hint">改任意条件，右侧会即时更新；场景按钮只是帮你快速演示，不是固定答案。</p>
+          <p class="model-live-hint">改任意条件，右侧三块结果即时更新；场景按钮只是帮你快速演示，不是固定答案。</p>
           <div class="model-form__row">
             <label>主类型<select id="model-main"></select></label>
             <label>是否免费<select id="model-free">
                 <option value="0">付费</option>
                 <option value="1">免费</option>
               </select></label>
-            <label>发售年份<input id="model-year" type="number" min="2015" max="2025" step="1" value="2025"
+            <label>售价（美元）<input id="model-price" type="number" min="0" max="150" step="0.01" value="14.99"
+                inputmode="decimal"></label>
+          </div>
+          <div class="model-form__row">
+            <label>发售月份<select id="model-month"></select></label>
+            <label>开发商历史作品数<input id="model-dev-n" type="number" min="0" max="300" step="1" value="0"
+                inputmode="numeric"></label>
+            <label>开发商最热作品评论量<input id="model-dev-max" type="number" min="0" max="900000" step="1" value="0"
                 inputmode="numeric"></label>
           </div>
-          <fieldset class="model-genres">
-            <legend>标签（最多选 5 个）<span id="model-genre-count">0 / 5</span></legend>
-            <div class="model-genres__grid" id="model-genres"></div>
+          <div class="model-form__row">
+            <label>开发商历史均分<input id="model-dev-rating" type="number" min="0" max="100" step="0.1" value="80"
+                inputmode="decimal"></label>
+            <label>成就数<input id="model-ach" type="number" min="0" max="3000" step="1" value="0"
+                inputmode="numeric"></label>
+            <label>支持语言数<input id="model-lang" type="number" min="1" max="40" step="1" value="1"
+                inputmode="numeric"></label>
+          </div>
+          <fieldset class="model-platforms">
+            <legend>平台与模式</legend>
+            <label class="model-check"><input type="checkbox" id="model-win" checked><span>Windows</span></label>
+            <label class="model-check"><input type="checkbox" id="model-mac"><span>Mac</span></label>
+            <label class="model-check"><input type="checkbox" id="model-linux"><span>Linux</span></label>
+            <label class="model-check"><input type="checkbox" id="model-mp"><span>多人/联机</span></label>
+            <label class="model-check"><input type="checkbox" id="model-dlc"><span>有 DLC</span></label>
           </fieldset>
           <div class="model-form__actions">
             <button class="model-button" type="submit">更新这次回测</button>
@@ -546,12 +633,12 @@
           </div>
         </form>
         <div class="model-result" id="model-result">
-          <p class="model-result__kicker">回测 P（12 个月内 ≥ 1,000 条评价）</p>
+          <p class="model-result__kicker">热度 · P（近 12 个月评论量 ≥ 同年 P90）</p>
           <b class="model-result__prob" id="model-prob">—</b>
           <div class="model-bar" aria-hidden="true"><i id="model-bar"></i><span id="model-base-mark"></span></div>
-          <div class="model-dots" id="model-dots" aria-hidden="true"></div>
-          <p class="model-dots__caption" id="model-dots-caption">——</p>
+          <p class="model-dots__caption" id="model-band">——</p>
           <p class="model-result__verdict" id="model-verdict">等待模型文件…</p>
+          <div class="model-heads" id="model-heads"></div>
           <div class="model-drivers" id="model-drivers"></div>
           <p class="model-explain" id="model-explain"></p>
           <dl class="model-result__metrics" id="model-metrics"></dl>
@@ -563,7 +650,7 @@
 
   <footer class="site-footer">
     <span>导师制项目 · Steam 市场观察 · v2.0 数据故事</span>
-    <span>全量 archive 150,279 款 · 1,964 款口碑样本 · 实时 TOP10</span>
+    <span>全量 archive 155,372 款 · 其中 56,484 款可评级 · 实时 TOP10</span>
   </footer>
 
   <div class="dossier-backdrop" id="dossier-backdrop"></div>
@@ -608,10 +695,11 @@
 
   <script src="js/echarts.min.js"></script>
   <script src="js/echarts-wordcloud.min.js"></script>
-  <script src="js/data.js"></script>
   <script src="js/lobby-data.js"></script>
   <script src="js/model-data.js"></script>
   <script src="js/model.js"></script>
+  <script src="js/three.min.js"></script>
+  <script src="js/intro3d.js"></script>
   <script src="js/lobby.js"></script>
 </body>
 

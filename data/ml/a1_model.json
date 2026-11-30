@@ -1,0 +1,376 @@
+{
+ "version": "a1-v1",
+ "trained_at": "2026-11-27 21:05",
+ "sample": {
+  "n": 4985,
+  "curves_ok": 1535,
+  "curve_coverage": 0.1535
+ },
+ "split": {
+  "train": "2015-2021",
+  "val": "2022",
+  "test": "2023-2024"
+ },
+ "heads": {
+  "hot": {
+   "label": "y_hot_p90",
+   "tag": "近12个月热度",
+   "C": 0.2,
+   "threshold": 0.1,
+   "features": [
+    "dev_prior_n",
+    "dev_log_max_rev",
+    "dev_mean_rating",
+    "achievements",
+    "dlc_count",
+    "supported_languages_count",
+    "price",
+    "is_free",
+    "release_month",
+    "windows",
+    "mac",
+    "linux",
+    "has_multiplayer"
+   ],
+   "genres": [
+    "Indie",
+    "Strategy",
+    "Free To Play",
+    "Simulation",
+    "其他",
+    "Casual",
+    "Adventure",
+    "Action",
+    "Racing",
+    "RPG",
+    "Sports"
+   ],
+   "baseline_genre": "Indie",
+   "scaler": {
+    "mean": {
+     "dev_prior_n": 2.6394849785407724,
+     "dev_log_max_rev": 0.6441631942521246,
+     "dev_mean_rating": 23.354845684007124,
+     "achievements": 24.08679065331426,
+     "dlc_count": 0.4568431092036242,
+     "supported_languages_count": 4.13590844062947,
+     "price": 6.575016690510253,
+     "is_free": 0.13829279923700524,
+     "release_month": 6.936099189318074,
+     "windows": 0.9990462565569862,
+     "mac": 0.21983786361468766,
+     "linux": 0.15450643776824036,
+     "has_multiplayer": 0.18788745827372436
+    },
+    "std": {
+     "dev_prior_n": 8.303765876222846,
+     "dev_log_max_rev": 0.8799403287393319,
+     "dev_mean_rating": 35.65555858389827,
+     "achievements": 204.38872447720715,
+     "dlc_count": 2.442504743832588,
+     "supported_languages_count": 9.994139104966159,
+     "price": 11.347707391983844,
+     "is_free": 0.3452070406527054,
+     "release_month": 3.4364200807764296,
+     "windows": 0.030868006357047704,
+     "mac": 0.4141366650467182,
+     "linux": 0.36143353255669186,
+     "has_multiplayer": 0.3906222744508611
+    }
+   },
+   "coef": [
+    -0.389612,
+    0.515831,
+    -0.159387,
+    0.108717,
+    0.517524,
+    0.267806,
+    0.276862,
+    0.416571,
+    -0.065778,
+    0.055766,
+    0.130647,
+    0.135533,
+    0.322764,
+    0.434566,
+    0.122405,
+    0.45793,
+    -0.514272,
+    -0.337887,
+    0.371889,
+    0.172587,
+    -0.236408,
+    0.604059,
+    -0.017016
+   ],
+   "intercept": -2.660123,
+   "platt": {
+    "a": 0.325636,
+    "b": -1.380346
+   },
+   "isotonic": null,
+   "metrics_val": {
+    "n": 547,
+    "positives": 55,
+    "base_rate": 0.1005,
+    "pr_auc": 0.19,
+    "roc_auc": 0.701,
+    "brier": 0.0893,
+    "brier_uncal": 0.0967,
+    "top10_precision": 0.2364,
+    "top10_recall": 0.2364,
+    "top10_lift": 2.35
+   },
+   "metrics_test": {
+    "n": 2341,
+    "positives": 237,
+    "base_rate": 0.1012,
+    "pr_auc": 0.2688,
+    "roc_auc": 0.7743,
+    "brier": 0.0861,
+    "brier_uncal": 0.085,
+    "top10_precision": 0.3034,
+    "top10_recall": 0.2996,
+    "top10_lift": 3.0
+   },
+   "by_year": {
+    "2023": {
+     "n": 651,
+     "positives": 66,
+     "pr_auc": 0.2159,
+     "top10_hit": 0.2923
+    },
+    "2024": {
+     "n": 901,
+     "positives": 92,
+     "pr_auc": 0.306,
+     "top10_hit": 0.3333
+    },
+    "2025": {
+     "n": 789,
+     "positives": 79,
+     "pr_auc": 0.2989,
+     "top10_hit": 0.3462
+    }
+   },
+   "histgb_test": {
+    "pr_auc": 0.4463,
+    "roc_auc": 0.8279
+   }
+  },
+  "long": null,
+  "rating": {
+   "label": "y_rating_top",
+   "tag": "相对口碑",
+   "C": 0.05,
+   "threshold": 0.25,
+   "features": [
+    "dev_prior_n",
+    "dev_log_max_rev",
+    "dev_mean_rating",
+    "achievements",
+    "dlc_count",
+    "supported_languages_count",
+    "price",
+    "is_free",
+    "release_month",
+    "windows",
+    "mac",
+    "linux",
+    "has_multiplayer"
+   ],
+   "genres": [
+    "Indie",
+    "Strategy",
+    "Free To Play",
+    "Simulation",
+    "其他",
+    "Casual",
+    "Adventure",
+    "Action",
+    "Racing",
+    "RPG",
+    "Sports"
+   ],
+   "baseline_genre": "Indie",
+   "scaler": {
+    "mean": {
+     "dev_prior_n": 2.678370786516854,
+     "dev_log_max_rev": 0.7543150041341362,
+     "dev_mean_rating": 28.05259828649431,
+     "achievements": 31.452247191011235,
+     "dlc_count": 0.5463483146067416,
+     "supported_languages_count": 4.617275280898877,
+     "price": 6.966334269662922,
+     "is_free": 0.15519662921348315,
+     "release_month": 6.69873595505618,
+     "windows": 1.0,
+     "mac": 0.2563202247191011,
+     "linux": 0.17696629213483145,
+     "has_multiplayer": 0.20997191011235955
+    },
+    "std": {
+     "dev_prior_n": 8.161755404215915,
+     "dev_log_max_rev": 0.9360537279323341,
+     "dev_mean_rating": 37.41913915570137,
+     "achievements": 247.42799252249972,
+     "dlc_count": 2.605221233682419,
+     "supported_languages_count": 10.335537003957533,
+     "price": 8.157162249982125,
+     "is_free": 0.3620920262782042,
+     "release_month": 3.4310788059992,
+     "windows": 1.0,
+     "mac": 0.43660069528008155,
+     "linux": 0.381640175535649,
+     "has_multiplayer": 0.40728823586758156
+    }
+   },
+   "coef": [
+    -0.119107,
+    -0.403528,
+    0.422966,
+    -0.078534,
+    0.067682,
+    0.024002,
+    0.040911,
+    -0.101116,
+    0.039461,
+    0.0,
+    0.150342,
+    0.053238,
+    -0.099189,
+    -0.114155,
+    -0.038784,
+    -0.353884,
+    -0.047993,
+    0.123336,
+    -0.096549,
+    0.156964,
+    0.14196,
+    -0.055627,
+    0.0
+   ],
+   "intercept": -1.057339,
+   "platt": {
+    "a": 0.85034,
+    "b": -0.169517
+   },
+   "isotonic": null,
+   "metrics_val": {
+    "n": 241,
+    "positives": 61,
+    "base_rate": 0.2531,
+    "pr_auc": 0.3297,
+    "roc_auc": 0.6241,
+    "brier": 0.186,
+    "brier_uncal": 0.1864,
+    "top10_precision": 0.4167,
+    "top10_recall": 0.1639,
+    "top10_lift": 1.65
+   },
+   "metrics_test": {
+    "n": 698,
+    "positives": 176,
+    "base_rate": 0.2521,
+    "pr_auc": 0.3206,
+    "roc_auc": 0.5819,
+    "brier": 0.1851,
+    "brier_uncal": 0.185,
+    "top10_precision": 0.3571,
+    "top10_recall": 0.142,
+    "top10_lift": 1.42
+   },
+   "by_year": {
+    "2023": {
+     "n": 267,
+     "positives": 67,
+     "pr_auc": 0.2684,
+     "top10_hit": 0.2308
+    },
+    "2024": {
+     "n": 317,
+     "positives": 80,
+     "pr_auc": 0.3945,
+     "top10_hit": 0.5161
+    },
+    "2025": {
+     "n": 114,
+     "positives": 29,
+     "pr_auc": 0.3683,
+     "top10_hit": 0.5455
+    }
+   },
+   "histgb_test": {
+    "pr_auc": 0.3235,
+    "roc_auc": 0.6113
+   }
+  }
+ },
+ "magnitude_bins": [
+  {
+   "raw_lo": 0.000522,
+   "raw_hi": 0.033325,
+   "p": 0.0628,
+   "n": 420,
+   "rev_p50": 3,
+   "rev_p90": 26,
+   "hit_rate": 0.019
+  },
+  {
+   "raw_lo": 0.033325,
+   "raw_hi": 0.050911,
+   "p": 0.0833,
+   "n": 419,
+   "rev_p50": 7,
+   "rev_p90": 46,
+   "hit_rate": 0.0239
+  },
+  {
+   "raw_lo": 0.050911,
+   "raw_hi": 0.082714,
+   "p": 0.0963,
+   "n": 419,
+   "rev_p50": 10,
+   "rev_p90": 109,
+   "hit_rate": 0.0573
+  },
+  {
+   "raw_lo": 0.082714,
+   "raw_hi": 0.139697,
+   "p": 0.1133,
+   "n": 419,
+   "rev_p50": 17,
+   "rev_p90": 262,
+   "hit_rate": 0.1002
+  },
+  {
+   "raw_lo": 0.139697,
+   "raw_hi": 0.211706,
+   "p": 0.132,
+   "n": 210,
+   "rev_p50": 27,
+   "rev_p90": 454,
+   "hit_rate": 0.1524
+  },
+  {
+   "raw_lo": 0.211706,
+   "raw_hi": 0.999968,
+   "p": 0.2244,
+   "n": 210,
+   "rev_p50": 184,
+   "rev_p90": 3045,
+   "hit_rate": 0.4714
+  }
+ ],
+ "label_notes": {
+  "hot": "近 12 个月评论量（Steam appreviewhistogram days=365，抓取于 2026-11-20，窗口约 2025-11 至 2026-11）>= 同发布年 P90；对上线一年内的新作，这个窗口≈首年",
+  "rating": "当前好评率(Fronk 快照 positive/negative) >= 同发布年 P75",
+  "long": "第 13-36 月评论量 / 首年评论量 >= 0.5；需要满 36 个月逐月观察，本轮曲线样本不足，未上线"
+ },
+ "feature_notes": {
+  "dev_prior_n": "该开发商在本作之前发布的游戏数（全量 Fronk，严格早于发售日）",
+  "dev_log_max_rev": "开发商历史最热作品评论量 log1p",
+  "dev_mean_rating": "开发商历史作品平均好评率，无历史=-1",
+  "dev_has_history": "开发商此前是否发过游戏"
+ }
+}

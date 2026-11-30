@@ -1,0 +1,21 @@
+{
+  "population": 113745,
+  "sample": 10000,
+  "seed": 42,
+  "window": "2015-01-01..2025-11-01",
+  "strata": "release year",
+  "years": {
+    "2015": 220,
+    "2016": 364,
+    "2017": 521,
+    "2018": 654,
+    "2019": 638,
+    "2020": 773,
+    "2021": 973,
+    "2022": 1082,
+    "2023": 1289,
+    "2024": 1776,
+    "2025": 1710
+  },
+  "note": "A1 sample; features exclude outcomes, price kept only for diagnostics, not for the model."
+}

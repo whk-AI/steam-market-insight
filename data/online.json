@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-11-24T14:57:29.552Z",
+  "fetchedAt": "2026-11-29T14:43:42.773Z",
   "source": "Steam charts + GetNumberOfCurrentPlayers",
   "top": [
     {
       "rank": 1,
       "appid": 730,
-      "current_players": 1027725
+      "current_players": 1257926
     },
     {
       "rank": 2,
       "appid": 578080,
-      "current_players": 616865
+      "current_players": 675363
     },
     {
       "rank": 3,
       "appid": 570,
-      "current_players": 738860
+      "current_players": 850477
     },
     {
       "rank": 4,
-      "appid": 4262460,
-      "current_players": 333767
+      "appid": 431960,
+      "current_players": 113858
     },
     {
       "rank": 5,
-      "appid": 431960,
-      "current_players": 107285
+      "appid": 4262460,
+      "current_players": 360025
     },
     {
       "rank": 6,
@@ -35,122 +35,122 @@
     {
       "rank": 7,
       "appid": 1172470,
-      "current_players": 180848
+      "current_players": 215456
     },
     {
       "rank": 8,
       "appid": 2868840,
-      "current_players": 130097
+      "current_players": 133892
     },
     {
       "rank": 9,
-      "appid": 4115450,
-      "current_players": 158400
+      "appid": 3240220,
+      "current_players": 143451
     },
     {
       "rank": 10,
       "appid": 1938090,
-      "current_players": 88180
+      "current_players": 107873
     },
     {
       "rank": 11,
-      "appid": 3240220,
-      "current_players": 117658
+      "appid": 1091500,
+      "current_players": 108986
     },
     {
       "rank": 12,
-      "appid": 1091500,
-      "current_players": 68456
+      "appid": 4115450,
+      "current_players": 127250
     },
     {
       "rank": 13,
       "appid": 236390,
-      "current_players": 67522
+      "current_players": 82609
     },
     {
       "rank": 14,
-      "appid": 322170,
-      "current_players": 37278
+      "appid": 1174180,
+      "current_players": 104766
     },
     {
       "rank": 15,
-      "appid": 359550,
-      "current_players": 37494
+      "appid": 322170,
+      "current_players": 51055
     },
     {
       "rank": 16,
-      "appid": 2767030,
-      "current_players": 31377
+      "appid": 381210,
+      "current_players": 63699
     },
     {
       "rank": 17,
-      "appid": 271590,
-      "current_players": 85867
+      "appid": 359550,
+      "current_players": 52283
     },
     {
       "rank": 18,
       "appid": 1973530,
-      "current_players": 45365
+      "current_players": 51451
     },
     {
       "rank": 19,
-      "appid": 230410,
-      "current_players": 59831
+      "appid": 2767030,
+      "current_players": 45134
     },
     {
       "rank": 20,
-      "appid": 250900,
-      "current_players": 40094
+      "appid": 271590,
+      "current_players": 91657
     },
     {
       "rank": 21,
-      "appid": 2357570,
-      "current_players": 40390
+      "appid": 230410,
+      "current_players": 71354
     },
     {
       "rank": 22,
-      "appid": 381210,
-      "current_players": 44870
+      "appid": 227300,
+      "current_players": 61024
     },
     {
       "rank": 23,
-      "appid": 1174180,
-      "current_players": 61970
+      "appid": 2357570,
+      "current_players": 48370
     },
     {
       "rank": 24,
-      "appid": 227300,
-      "current_players": 47019
+      "appid": 250900,
+      "current_players": 44417
     },
     {
       "rank": 25,
       "appid": 413150,
-      "current_players": 66627
+      "current_players": 78775
     },
     {
       "rank": 26,
-      "appid": 3393110,
-      "current_players": 118542
+      "appid": 105600,
+      "current_players": 41195
     },
     {
       "rank": 27,
-      "appid": 440,
-      "current_players": 94948
+      "appid": 252490,
+      "current_players": 100806
     },
     {
       "rank": 28,
-      "appid": 1867240,
-      "current_players": 44942
+      "appid": 440,
+      "current_players": 110395
     },
     {
       "rank": 29,
-      "appid": 252490,
-      "current_players": 79113
+      "appid": 3241660,
+      "current_players": 37876
     },
     {
       "rank": 30,
-      "appid": 4348910,
-      "current_players": 76166
+      "appid": 550,
+      "current_players": 30570
     }
   ]
 }

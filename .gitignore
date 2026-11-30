@@ -21,3 +21,7 @@ log_summary.txt
 stats.json
 stats_tmp.json
 scripts/cdp_shot.js
+
+# 归档：旧备份 + 一次性探针/补丁脚本，不进库
+_archive/
+shots/
