@@ -1,113 +1,113 @@
 {
-  "fetchedAt": "2026-11-16T22:04:00+08:00",
+  "fetchedAt": "2026-12-03T11:43:22+08:00",
   "window": {
-    "from": "2026-11-09",
-    "to": "2026-11-15"
+    "from": "2026-11-27",
+    "to": "2026-12-02"
   },
   "ordering": "Steam Store Released_DESC，取窗口内最新上线的 10 款；不是下载量榜。",
   "downloadsAvailable": false,
   "downloadsNote": "Steam 不公开下载量；本页只提供 Steam 商店下载入口，不用评分数/在线数伪造下载量。",
-  "source": "Steam Store Search（Released_DESC，category1=998）",
+  "source": "Steam Store Search（Released_DESC，category1=998，cc=us / l=english）",
   "items": [
     {
-      "rank": 1,
-      "appid": 5379220,
-      "name": "Welcome Home, Resident",
-      "date": "2026-11-15",
-      "price": "$12.99",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5379220/header.jpg",
-      "store": "https://store.steampowered.com/app/5379220/",
-      "downloads": null
+      "appid": 2597090,
+      "name": "Gravity well",
+      "date": "2026-12-02",
+      "price": "$2.39",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2597090/header.jpg",
+      "store": "https://store.steampowered.com/app/2597090/",
+      "downloads": null,
+      "rank": 1
     },
     {
-      "rank": 2,
-      "appid": 4444800,
-      "name": "Obey Me! Sinner's Choice: Lucifer",
-      "date": "2026-11-15",
-      "price": "$26.99",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4444800/header.jpg",
-      "store": "https://store.steampowered.com/app/4444800/",
-      "downloads": null
+      "appid": 5587540,
+      "name": "Mystery Blocks: Polyomino Puzzle",
+      "date": "2026-12-02",
+      "price": "$0.59",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5587540/header.jpg",
+      "store": "https://store.steampowered.com/app/5587540/",
+      "downloads": null,
+      "rank": 2
     },
     {
-      "rank": 3,
-      "appid": 4574120,
-      "name": "Civilization Idle",
-      "date": "2026-11-15",
-      "price": null,
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4574120/header.jpg",
-      "store": "https://store.steampowered.com/app/4574120/",
-      "downloads": null
+      "appid": 4966440,
+      "name": "Rogue Link Loop",
+      "date": "2026-12-02",
+      "price": "$4.49",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4966440/header.jpg",
+      "store": "https://store.steampowered.com/app/4966440/",
+      "downloads": null,
+      "rank": 3
     },
     {
-      "rank": 4,
-      "appid": 5441840,
-      "name": "The Inkwright",
-      "date": "2026-11-15",
-      "price": "$1.18",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5441840/header.jpg",
-      "store": "https://store.steampowered.com/app/5441840/",
-      "downloads": null
-    },
-    {
-      "rank": 5,
-      "appid": 4559250,
-      "name": "No One Leaves the Starter Village",
-      "date": "2026-11-15",
-      "price": "$7.99",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4559250/header.jpg",
-      "store": "https://store.steampowered.com/app/4559250/",
-      "downloads": null
-    },
-    {
-      "rank": 6,
-      "appid": 5333130,
-      "name": "Trick Nor Treat",
-      "date": "2026-11-15",
+      "appid": 4842820,
+      "name": "深淵戰紀：地下城",
+      "date": "2026-12-02",
       "price": "免费",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5333130/header.jpg",
-      "store": "https://store.steampowered.com/app/5333130/",
-      "downloads": null
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4842820/header.jpg",
+      "store": "https://store.steampowered.com/app/4842820/",
+      "downloads": null,
+      "rank": 4
     },
     {
-      "rank": 7,
-      "appid": 5234890,
-      "name": "ParkingWars",
-      "date": "2026-11-15",
-      "price": "$2.99",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5234890/header.jpg",
-      "store": "https://store.steampowered.com/app/5234890/",
-      "downloads": null
+      "appid": 4950970,
+      "name": "MORS",
+      "date": "2026-12-02",
+      "price": "免费",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4950970/header.jpg",
+      "store": "https://store.steampowered.com/app/4950970/",
+      "downloads": null,
+      "rank": 5
     },
     {
-      "rank": 8,
-      "appid": 5474070,
-      "name": "SWARM GATE",
-      "date": "2026-11-15",
-      "price": null,
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5474070/header.jpg",
-      "store": "https://store.steampowered.com/app/5474070/",
-      "downloads": null
+      "appid": 4507060,
+      "name": "Vanguard Valiants",
+      "date": "2026-12-02",
+      "price": "$8.99",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4507060/header.jpg",
+      "store": "https://store.steampowered.com/app/4507060/",
+      "downloads": null,
+      "rank": 6
     },
     {
-      "rank": 9,
-      "appid": 4940260,
-      "name": "GrooveDeck",
-      "date": "2026-11-15",
-      "price": null,
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4940260/header.jpg",
-      "store": "https://store.steampowered.com/app/4940260/",
-      "downloads": null
+      "appid": 4924810,
+      "name": "GALAXY BEAT",
+      "date": "2026-12-02",
+      "price": "$10.99",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4924810/header.jpg",
+      "store": "https://store.steampowered.com/app/4924810/",
+      "downloads": null,
+      "rank": 7
     },
     {
-      "rank": 10,
-      "appid": 4946270,
-      "name": "SonicPanic",
-      "date": "2026-11-15",
-      "price": null,
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4946270/header.jpg",
-      "store": "https://store.steampowered.com/app/4946270/",
-      "downloads": null
+      "appid": 5198040,
+      "name": "Nothing Unusual",
+      "date": "2026-12-02",
+      "price": "$3.99",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5198040/header.jpg",
+      "store": "https://store.steampowered.com/app/5198040/",
+      "downloads": null,
+      "rank": 8
+    },
+    {
+      "appid": 5274670,
+      "name": "Revengeful dwell",
+      "date": "2026-12-02",
+      "price": "$6.39",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5274670/header.jpg",
+      "store": "https://store.steampowered.com/app/5274670/",
+      "downloads": null,
+      "rank": 9
+    },
+    {
+      "appid": 5019910,
+      "name": "Scale A Building",
+      "date": "2026-12-02",
+      "price": "$4.49",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5019910/header.jpg",
+      "store": "https://store.steampowered.com/app/5019910/",
+      "downloads": null,
+      "rank": 10
     }
   ]
 }

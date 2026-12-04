@@ -1,156 +1,246 @@
 {
-  "fetchedAt": "2026-11-29T14:43:42.773Z",
-  "source": "Steam charts + GetNumberOfCurrentPlayers",
+  "fetchedAt": "2026-12-03T14:04:07.403Z",
+  "source": "Steam GetMostPlayedGames + GetNumberOfCurrentPlayers（当前在线）",
   "top": [
     {
       "rank": 1,
       "appid": 730,
-      "current_players": 1257926
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": null,
+      "name": "Counter-Strike 2"
     },
     {
       "rank": 2,
-      "appid": 578080,
-      "current_players": 675363
+      "appid": 570,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": null,
+      "name": "Dota 2"
     },
     {
       "rank": 3,
-      "appid": 570,
-      "current_players": 850477
+      "appid": 578080,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 823261,
+      "name": "PUBG: BATTLEGROUNDS"
     },
     {
       "rank": 4,
-      "appid": 431960,
-      "current_players": 113858
+      "appid": 4262460,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 264331,
+      "name": "ROB RUN"
     },
     {
       "rank": 5,
-      "appid": 4262460,
-      "current_players": 360025
+      "appid": 1172470,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 212862,
+      "name": "Apex Legends™"
     },
     {
       "rank": 6,
-      "appid": 1422450,
-      "current_players": null
+      "appid": 3419430,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 201364,
+      "name": "Bongo Cat"
     },
     {
       "rank": 7,
-      "appid": 1172470,
-      "current_players": 215456
+      "appid": 1422450,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": null,
+      "name": "Deadlock"
     },
     {
       "rank": 8,
       "appid": 2868840,
-      "current_players": 133892
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 114684,
+      "name": "Slay the Spire 2"
     },
     {
       "rank": 9,
       "appid": 3240220,
-      "current_players": 143451
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 108997,
+      "name": "Grand Theft Auto V Enhanced"
     },
     {
       "rank": 10,
-      "appid": 1938090,
-      "current_players": 107873
+      "appid": 440,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 107349,
+      "name": "Team Fortress 2"
     },
     {
       "rank": 11,
-      "appid": 1091500,
-      "current_players": 108986
+      "appid": 431960,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 105921,
+      "name": "Wallpaper Engine"
     },
     {
       "rank": 12,
-      "appid": 4115450,
-      "current_players": 127250
+      "appid": 5052450,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 103455,
+      "name": "挂币英雄"
     },
     {
       "rank": 13,
-      "appid": 236390,
-      "current_players": 82609
+      "appid": 4115450,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 96528,
+      "name": "影之刃零"
     },
     {
       "rank": 14,
-      "appid": 1174180,
-      "current_players": 104766
+      "appid": 2507950,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 89963,
+      "name": "Delta Force"
     },
     {
       "rank": 15,
-      "appid": 322170,
-      "current_players": 51055
+      "appid": 1938090,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 89941,
+      "name": "Call of Duty®"
     },
     {
       "rank": 16,
-      "appid": 381210,
-      "current_players": 63699
+      "appid": 1973530,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 77680,
+      "name": "Limbus Company"
     },
     {
       "rank": 17,
-      "appid": 359550,
-      "current_players": 52283
+      "appid": 1174180,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 78025,
+      "name": "Red Dead Redemption 2"
     },
     {
       "rank": 18,
-      "appid": 1973530,
-      "current_players": 51451
+      "appid": 271590,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 77166,
+      "name": "Grand Theft Auto V Legacy"
     },
     {
       "rank": 19,
-      "appid": 2767030,
-      "current_players": 45134
+      "appid": 1091500,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 72024,
+      "name": "Cyberpunk 2077"
     },
     {
       "rank": 20,
-      "appid": 271590,
-      "current_players": 91657
+      "appid": 236390,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 68697,
+      "name": "War Thunder"
     },
     {
       "rank": 21,
-      "appid": 230410,
-      "current_players": 71354
+      "appid": 413150,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 67369,
+      "name": "Stardew Valley"
     },
     {
       "rank": 22,
-      "appid": 227300,
-      "current_players": 61024
+      "appid": 3678970,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 64350,
+      "name": "TBH: Task Bar Hero"
     },
     {
       "rank": 23,
-      "appid": 2357570,
-      "current_players": 48370
+      "appid": 230410,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 57841,
+      "name": "Warframe"
     },
     {
       "rank": 24,
-      "appid": 250900,
-      "current_players": 44417
+      "appid": 252490,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 57451,
+      "name": "Rust"
     },
     {
       "rank": 25,
-      "appid": 413150,
-      "current_players": 78775
+      "appid": 1203220,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 54195,
+      "name": "NARAKA: BLADEPOINT"
     },
     {
       "rank": 26,
-      "appid": 105600,
-      "current_players": 41195
+      "appid": 4348910,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 53338,
+      "name": "深空当铺：可能是偷的"
     },
     {
       "rank": 27,
-      "appid": 252490,
-      "current_players": 100806
+      "appid": 438100,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 52290,
+      "name": "VRChat"
     },
     {
       "rank": 28,
-      "appid": 440,
-      "current_players": 110395
+      "appid": 322330,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 50674,
+      "name": "Don't Starve Together"
     },
     {
       "rank": 29,
-      "appid": 3241660,
-      "current_players": 37876
+      "appid": 1426210,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 50723,
+      "name": "It Takes Two"
     },
     {
       "rank": 30,
-      "appid": 550,
-      "current_players": 30570
+      "appid": 381210,
+      "last_week_rank": null,
+      "peak_in_game": null,
+      "current_players": 50050,
+      "name": "Dead by Daylight"
     }
   ]
 }

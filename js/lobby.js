@@ -823,12 +823,49 @@
     const data = state.newReleases || {};
     const list = $('#new-release-list');
     const note = $('#new-release-note');
+    const eyebrow = $('#nr-eyebrow');
+    const title = $('#nr-title');
+    const desc = $('#nr-desc');
+    const takeaway = $('#nr-takeaway');
     if (!list) return;
     const items = Array.isArray(data.items) ? data.items : [];
     if (!items.length) {
       list.innerHTML = '<p class="new-release__empty">新游快照暂未接通。</p>';
       if (note) note.textContent = '没有可用的新游窗口数据。';
       return;
+    }
+    const win = data.window || {};
+    const md = (d) => String(d || '').slice(5).replace('-', '.');
+    const cn = (d) => {
+      const parts = String(d || '').split('-');
+      return Number(parts[1]) + ' 月 ' + Number(parts[2]) + ' 日';
+    };
+    const dates = items.map((i) => String(i.date || ''));
+    const unique = [...new Set(dates)];
+    const fetched = data.fetchedAt ? new Date(data.fetchedAt) : null;
+    const fetchedLabel = fetched ? (fetched.getMonth() + 1) + ' 月 ' + fetched.getDate() + ' 日' : '—';
+
+    if (eyebrow) {
+      eyebrow.textContent = '05B / 新游窗口 · ' + md(win.from) + '—' + md(win.to) + ' 快照';
+    }
+    if (title) {
+      if (unique.length === 1) {
+        title.innerHTML = '窗口内 ' + items.length + ' 款新游，<span>都落在 ' + esc(cn(unique[0])) + '</span>';
+      } else {
+        title.textContent = '窗口内 ' + items.length + ' 款新游，按上架日期倒序';
+      }
+    }
+    if (desc) {
+      desc.textContent = '按 Steam Store 上线日期倒序，取 ' + md(win.from) + '—' + md(win.to) +
+        ' 窗口内最新上线的 ' + items.length + ' 款；这是“上线窗口”，不是下载量榜。快照抓于 ' +
+        fetchedLabel + '，之后的新游不在本表。';
+    }
+    if (takeaway) {
+      const dayLine = unique.length === 1
+        ? '这个窗口里最新的 ' + items.length + ' 款都落在 ' + cn(unique[0])
+        : '这个窗口里最新的 ' + items.length + ' 款集中在这几天上架';
+      takeaway.innerHTML = '<b>结论</b> ' + dayLine +
+        '——只能说明当天是上架高峰，不能说明游戏质量或销量。Steam 不公开下载量，窗口里不存在“谁下载最多”的可比数据，能确认的只有上线时点和商店入口。所谓“新游榜”本身就是伪命题：没有下载量，就没有真榜。';
     }
     list.innerHTML = items.map((item) => {
       const date = String(item.date || '').slice(5).replace('-', '/');
@@ -878,13 +915,21 @@
     const drivers = $('#model-drivers');
     const explain = $('#model-explain');
     const presets = $('#model-presets');
+    const ladder = $('#model-ladder');
 
     if (!model || !model.heads || typeof window.ModelLabA1 === 'undefined') {
       root.classList.add('is-missing');
       prob.textContent = '—';
       verdict.textContent = '模型文件尚未接通；页面不显示假概率。';
       note.textContent = '运行 scripts/train_a1.py 生成 data/ml/a1_model.json，再运行 scripts/build_model_bundle.py 后，本区自动出现试算。';
+      const crystalBox = $('#model-3d');
+      if (crystalBox) crystalBox.classList.add('is-unavailable');
       return;
+    }
+
+    const crystalCanvas = $('#model-3d-canvas');
+    if (crystalCanvas && window.ModelCrystal3D) {
+      window.ModelCrystal3D.init(crystalCanvas);
     }
 
     if (!mainSelect.options.length) {
@@ -1004,6 +1049,25 @@
       ).join('');
     };
 
+    const renderLadder = (bins, activeBand) => {
+      if (!ladder) return;
+      if (!bins || !bins.length) { ladder.innerHTML = ''; return; }
+      const maxHit = Math.max.apply(null, bins.map((b) => Number(b.hit_rate) || 0).concat([0.001]));
+      const activeIdx = activeBand ? bins.indexOf(activeBand) : -1;
+      ladder.innerHTML = '<p class="model-ladder__title">概率参照阶梯 <small>柱高 = 该档实测进 P90 比例，高亮为当前输入所在档</small></p>' +
+        '<div class="model-ladder__bars">' +
+        bins.map((b, i) => {
+          const hit = Number(b.hit_rate) || 0;
+          const h = Math.max(4, Math.round(hit / maxHit * 100));
+          const on = i === activeIdx ? ' is-on' : '';
+          return '<div class="ladder-col' + on + '">' +
+            '<b>' + share(hit * 100) + '</b>' +
+            '<i class="ladder-col__track"><i class="ladder-col__bar" style="height:' + h + '%"></i></i>' +
+            '<span>中位 ' + fmt(b.rev_p50) + ' 条</span>' +
+          '</div>';
+        }).join('') + '</div>';
+    };
+
     const render = () => {
       try {
         const input = readInput();
@@ -1027,9 +1091,18 @@
           bandText.textContent = '量级分箱未生成。';
         }
 
+        renderLadder(model.magnitude_bins || [], pred.band);
+
         renderHeads(pred);
         const rows = contributions(input);
         renderDrivers(rows);
+        if (window.ModelCrystal3D) {
+          window.ModelCrystal3D.update({
+            probability: pred.hot || 0,
+            baseline: base,
+            drivers: rows.slice(0, 5),
+          });
+        }
         const positives = rows.filter((row) => row.value > 0).slice(0, 2).map((row) => row.label);
         const negatives = rows.filter((row) => row.value < 0).slice(0, 2).map((row) => row.label);
         explain.textContent = '按这套输入，模型估计有 ' + pct.toFixed(1) +
@@ -1606,14 +1679,20 @@
       if (note) note.textContent = '未渲染，避免给出无依据排名。';
       return;
     }
-    box.innerHTML = items.map((item, index) => (
-      '<div class="dev-row">' +
-      '<span class="dev-row__no">' + String(index + 1).padStart(2, '0') + '</span>' +
-      '<span class="dev-row__name">' + esc(item.developer) + '<small>代表作：' + esc(item.top_game) + '</small></span>' +
-      '<span class="dev-row__n">' + fmt(item.n) + ' 款</span>' +
-      '<span class="dev-row__score">' + Number(item.avg_rating).toFixed(1) + '</span>' +
-      '</div>'
-    )).join('');
+    box.innerHTML = items.map((item, index) => {
+      const rating = Number(item.avg_rating) || 0;
+      const letter = (String(item.developer || '').match(/[A-Za-z0-9一-龥]/) || ['?'])[0].toUpperCase();
+      const tier = rating >= 95 ? 'is-high' : rating >= 90 ? 'is-mid' : 'is-low';
+      const barW = Math.max(3, Math.min(100, rating));
+      return '<div class="dev-row">' +
+        '<span class="dev-row__no">' + String(index + 1).padStart(2, '0') + '</span>' +
+        '<span class="dev-row__avatar ' + tier + '">' + esc(letter) + '</span>' +
+        '<span class="dev-row__name">' + esc(item.developer) + '<small>代表作：' + esc(item.top_game) + '</small></span>' +
+        '<span class="dev-row__n">' + fmt(item.n) + ' 款</span>' +
+        '<span class="dev-row__score"><b>' + rating.toFixed(1) + '</b>' +
+          '<i class="dev-row__track"><i class="dev-row__fill" style="width:' + barW + '%"></i></i></span>' +
+        '</div>';
+    }).join('');
     if (note) {
       note.textContent = '口径：全量 ' + fmt((state.repMatrix && state.repMatrix.sample) || 0)
         + ' 款有真实好评率（评论 ≥10 条）的游戏里，共 ' + fmt(data.covered) + ' 个开发商名有记录，其中 '

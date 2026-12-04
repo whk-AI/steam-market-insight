@@ -1,125 +1,53 @@
 {
-  "fetchedAt": "2026-11-29T14:42:22.731Z",
-  "durationSec": 2471,
+  "fetchedAt": "2026-11-30T14:48:04.945Z",
+  "durationSec": 2760,
   "gameCount": 123,
-  "poolTotal": 146,
-  "successCount": 83,
-  "failCount": 63,
+  "poolTotal": 112,
+  "successCount": 76,
+  "failCount": 36,
   "failedList": [
     {
-      "appid": 289070,
+      "appid": 255710,
       "reason": "fetch failed"
     },
     {
-      "appid": 294100,
+      "appid": 1086940,
       "reason": "fetch failed"
     },
     {
-      "appid": 322330,
+      "appid": 1091500,
       "reason": "fetch failed"
     },
     {
-      "appid": 374320,
+      "appid": 1142710,
       "reason": "fetch failed"
     },
     {
-      "appid": 381210,
+      "appid": 1144200,
       "reason": "fetch failed"
     },
     {
-      "appid": 413150,
+      "appid": 1145350,
       "reason": "fetch failed"
     },
     {
-      "appid": 431960,
+      "appid": 1145360,
       "reason": "fetch failed"
     },
     {
-      "appid": 499170,
+      "appid": 1172620,
       "reason": "fetch failed"
     },
     {
-      "appid": 518790,
+      "appid": 1203220,
       "reason": "fetch failed"
-    },
-    {
-      "appid": 552990,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 578080,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 594650,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1222140,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1237970,
-      "reason": "超时"
-    },
-    {
-      "appid": 1238810,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1238840,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1243830,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1245620,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1329410,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1364780,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1420310,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1426210,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1462040,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 1624417,
-      "reason": "appdetails无数据"
-    },
-    {
-      "appid": 1675200,
-      "reason": "type非game"
     },
     {
       "appid": 2138330,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 2139460,
-      "reason": "fetch failed"
+      "reason": "type非game"
     },
     {
       "appid": 2183900,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 2185060,
       "reason": "fetch failed"
     },
     {
@@ -139,10 +67,6 @@
       "reason": "fetch failed"
     },
     {
-      "appid": 2406770,
-      "reason": "fetch failed"
-    },
-    {
       "appid": 2483190,
       "reason": "fetch failed"
     },
@@ -152,6 +76,10 @@
     },
     {
       "appid": 2531310,
+      "reason": "fetch failed"
+    },
+    {
+      "appid": 2537590,
       "reason": "fetch failed"
     },
     {
@@ -172,94 +100,58 @@
     },
     {
       "appid": 2807960,
+      "reason": "超时"
+    },
+    {
+      "appid": 3722330,
+      "reason": "超时"
+    },
+    {
+      "appid": 3768760,
       "reason": "fetch failed"
     },
     {
-      "appid": 2868840,
+      "appid": 3892270,
+      "reason": "超时"
+    },
+    {
+      "appid": 3932890,
       "reason": "fetch failed"
     },
     {
-      "appid": 2909400,
+      "appid": 4001890,
       "reason": "fetch failed"
     },
     {
-      "appid": 2947440,
+      "appid": 4019220,
       "reason": "fetch failed"
     },
     {
-      "appid": 3010850,
+      "appid": 4080220,
       "reason": "fetch failed"
     },
     {
-      "appid": 3240220,
+      "appid": 4115450,
       "reason": "fetch failed"
     },
     {
-      "appid": 3241660,
+      "appid": 4253570,
       "reason": "fetch failed"
     },
     {
-      "appid": 3280350,
+      "appid": 4262460,
       "reason": "fetch failed"
     },
     {
-      "appid": 3321460,
+      "appid": 4348910,
       "reason": "fetch failed"
     },
     {
-      "appid": 3347910,
+      "appid": 4356430,
       "reason": "fetch failed"
-    },
-    {
-      "appid": 3425460,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 3489700,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 3527290,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 3582480,
-      "reason": "fetch failed"
-    },
-    {
-      "appid": 4165870,
-      "reason": "type非game"
-    },
-    {
-      "appid": 4165890,
-      "reason": "type非game"
-    },
-    {
-      "appid": 4165910,
-      "reason": "type非game"
-    },
-    {
-      "appid": 5054990,
-      "reason": "appdetails无数据"
-    },
-    {
-      "appid": 5086460,
-      "reason": "appdetails无数据"
-    },
-    {
-      "appid": 5100200,
-      "reason": "appdetails无数据"
-    },
-    {
-      "appid": 5342570,
-      "reason": "appdetails无数据"
-    },
-    {
-      "appid": 5598680,
-      "reason": "appdetails无数据"
     }
   ],
-  "keptCount": 30,
+  "keptCount": 18,
   "existingCount": 123,
   "sources": [
     "top_sellers",

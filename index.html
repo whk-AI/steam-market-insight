@@ -359,12 +359,12 @@
 
     <section class="wing wing--newreleases" id="newreleases" data-wing="newreleases">
       <div class="wing__head">
-        <p class="eyebrow">05B / 新游窗口 · 11.09—11.15 快照</p>
-        <h2>窗口内 10 款新游，<span>都落在 11 月 15 日</span></h2>
-        <p>按 Steam Store 上线日期倒序，取 11 月 9–15 日窗口内最新上线的 10 款；这是“上线窗口”，不是下载量榜。快照抓于 11 月 16 日，之后的新游不在本表。</p>
+        <p class="eyebrow" id="nr-eyebrow">05B / 新游窗口 · 快照</p>
+        <h2 id="nr-title">窗口内最新上线的游戏</h2>
+        <p id="nr-desc">按 Steam Store 上线日期倒序，取窗口内最新上线的 10 款；这是“上线窗口”，不是下载量榜。</p>
         <p class="wing__note">口径：Steam 不公开下载量；本页只给 Steam 商店下载入口，不拿评价数/在线数冒充下载量。</p>
       </div>
-      <p class="wing__takeaway"><b>结论</b> 这个窗口里最新的 10 款都落在 11 月 15 日——只能说明当天是上架高峰，
+      <p class="wing__takeaway" id="nr-takeaway"><b>结论</b> 窗口里最新的 10 款集中在同一天上架，只能说明当天是上架高峰，
         不能说明游戏质量或销量。Steam 不公开下载量，窗口里不存在“谁下载最多”的可比数据，能确认的只有上线时点和商店入口。所谓“新游榜”本身就是伪命题：没有下载量，就没有真榜。</p>
       <div class="new-release">
         <div class="new-release__row new-release__row--head">
@@ -492,84 +492,25 @@
         </div>
         <div class="method__card">
           <b>类型</b>
-          <p>一款游戏可以同时属于多个大类，多标签合计 417,721 次归属，平均一款挂 2.69 个；大厅按主类型只算一次，合计 146,498；另有 8,874 款没有任何大类命中，单列为“未归入”。</p>
+          <p>一款游戏可以同时属于多个大类，多标签合计 417,721 次归属；大厅按主类型只算一次（146,498），另有 8,874 款没有任何大类命中，单列为“未归入”。</p>
         </div>
         <div class="method__card">
           <b>口碑</b>
-          <p>155,372 款为分母：56,484 款（36.4%）评论 ≥10 条、有可信好评率，按 S（≥95）/A（85–95）/B（70–85）/C（&lt;70）分档；其余 98,888 款（63.6%）评论不足 10 条，单列“无评级”，不硬分档。各档占比都是对 155,372 算的。</p>
-          <p class="method__sensitivity" id="sensitivity">正在计算评价数门槛敏感性…</p>
+          <p>155,372 款为分母：56,484 款（36.4%）评论 ≥10 条、有可信好评率，按 S（≥95）/A（85–95）/B（70–85）/C（&lt;70）分档；其余 98,888 款（63.6%）评论不足 10 条，单列“无评级”，不硬分档。门槛取 ≥10 条：放宽到 1 条或收紧到 50 条，四档的相对形状基本不变。</p>
         </div>
         <div class="method__card">
           <b>补充字段</b>
-          <p>开发商、发行商、平台、owners、语言数、DLC、成就、时长来自 FronkonGames 2026-09-08 快照（CC-BY-4.0），按 appid 左连接：全量命中 123,795 款（79.7%），口碑样本命中 56,484 款（100%，开发商字段随同一条记录一起带过来）。join 不到的一律留空，不填默认值；`tags` 在源快照里为空，跟随保持空。</p>
+          <p>开发商、发行商、平台、owners、语言数、DLC、成就、时长来自 FronkonGames 2026-09-08 快照（CC-BY-4.0），按 appid 左连接；join 不到的一律留空，不填默认值。</p>
         </div>
         <div class="method__card">
           <b>覆盖口径</b>
-          <p>56,484 款口碑样本的推荐量合计占全站 98.3%（分母 103,364,169，按 <code>rep_matrix.json</code> 现算）。剩下 1.7% 基本落在评论不足 10 条的长尾里。<code>total_reviews</code> 只有这 56,484 款有值，所以评论量占比是 100%，不能拿来当“覆盖全站评论”的证据。</p>
+          <p>56,484 款口碑样本的推荐量合计占全站 98.3%；剩下 1.7% 基本落在评论不足 10 条的长尾里。<code>total_reviews</code> 只有这 56,484 款有值，不能拿来当“覆盖全站评论”的证据。</p>
         </div>
         <div class="method__card">
           <b>价格</b>
           <p>archive 快照价格折算 USD；全样本均价含 0 元/未定价，付费统计只取 price&gt;0；不是当日汇率，也不是首发价。</p>
         </div>
       </div>
-      <div class="missed" id="missed">
-        <div class="missed__head">
-          <p class="eyebrow">没有好评率的名单 · 36 款</p>
-          <p class="missed__why">推荐数都排在全站前 2,000，但第三方快照里的好评/差评计数是 0，所以它们进不了这 56,484 款的分层：17 款是 2025 年的新游，评论还没攒够；19 款是 2019—2024
-            年的冷门或成人向作品，讨论本来就少。拿不到数就留空，不估不补——这也是分层样本占全量只有 36.4% 的原因之一。</p>
-        </div>
-        <div class="missed__grid">
-          <div class="missed__item" title="Assassin’s Creed Shadows"><b>Assassin’s Creed Shadows</b><span>2025</span>
-          </div>
-          <div class="missed__item" title="Broken Arrow"><b>Broken Arrow</b><span>2025</span></div>
-          <div class="missed__item" title="Dune: Awakening"><b>Dune: Awakening</b><span>2025</span></div>
-          <div class="missed__item" title="Five Nights at Freddy's: Secret of the Mimic"><b>Five Nights at Freddy's:
-              Secret of the Mimic</b><span>2025</span></div>
-          <div class="missed__item" title="Grounded 2"><b>Grounded 2</b><span>2025</span></div>
-          <div class="missed__item" title="Killing Floor 3"><b>Killing Floor 3</b><span>2025</span></div>
-          <div class="missed__item" title="Mafia: The Old Country"><b>Mafia: The Old Country</b><span>2025</span></div>
-          <div class="missed__item" title="Mage Arena"><b>Mage Arena</b><span>2025</span></div>
-          <div class="missed__item" title="PEAK"><b>PEAK</b><span>2025</span></div>
-          <div class="missed__item" title="REMATCH"><b>REMATCH</b><span>2025</span></div>
-          <div class="missed__item" title="Stellar Blade™"><b>Stellar Blade™</b><span>2025</span></div>
-          <div class="missed__item" title="Stronghold Crusader: Definitive Edition"><b>Stronghold Crusader: Definitive
-              Edition</b><span>2025</span></div>
-          <div class="missed__item" title="The Alters"><b>The Alters</b><span>2025</span></div>
-          <div class="missed__item" title="Titan Quest II"><b>Titan Quest II</b><span>2025</span></div>
-          <div class="missed__item" title="Warhammer 40,000: Dawn of War - Definitive Edition"><b>Warhammer 40,000: Dawn
-              of War - Definitive Edition</b><span>2025</span></div>
-          <div class="missed__item" title="WUCHANG: Fallen Feathers"><b>WUCHANG: Fallen Feathers</b><span>2025</span>
-          </div>
-          <div class="missed__item" title="情感反诈模拟器"><b>情感反诈模拟器</b><span>2025</span></div>
-          <div class="missed__item" title="Command &amp; Conquer Red Alert™ 2 and Yuri’s Revenge™"><b>Command &amp;
-              Conquer Red Alert™ 2 and Yuri’s Revenge™</b><span>2024</span></div>
-          <div class="missed__item" title="Shawarma Legend"><b>Shawarma Legend</b><span>2024</span></div>
-          <div class="missed__item" title="Subverse"><b>Subverse</b><span>2024</span></div>
-          <div class="missed__item" title="Summer Clover"><b>Summer Clover</b><span>2024</span></div>
-          <div class="missed__item" title="THRONE AND LIBERTY"><b>THRONE AND LIBERTY</b><span>2024</span></div>
-          <div class="missed__item" title="your wife"><b>your wife</b><span>2024</span></div>
-          <div class="missed__item" title="Call of Duty®: Modern Warfare® III"><b>Call of Duty®: Modern Warfare®
-              III</b><span>2023</span></div>
-          <div class="missed__item" title="Call of Duty®: Modern Warfare® II"><b>Call of Duty®: Modern Warfare®
-              II</b><span>2022</span></div>
-          <div class="missed__item" title="Call of Duty®: Warzone™"><b>Call of Duty®: Warzone™</b><span>2022</span>
-          </div>
-          <div class="missed__item" title="Fear &amp; Hunger 2: Termina"><b>Fear &amp; Hunger 2:
-              Termina</b><span>2022</span></div>
-          <div class="missed__item" title="FreshWomen - Season 1"><b>FreshWomen - Season 1</b><span>2022</span></div>
-          <div class="missed__item" title="Kaiju Princess"><b>Kaiju Princess</b><span>2022</span></div>
-          <div class="missed__item" title="Orc Massage"><b>Orc Massage</b><span>2022</span></div>
-          <div class="missed__item" title="Stacklands"><b>Stacklands</b><span>2022</span></div>
-          <div class="missed__item" title="Treasure of Nadia"><b>Treasure of Nadia</b><span>2022</span></div>
-          <div class="missed__item" title="HuniePop 2: Double Date"><b>HuniePop 2: Double Date</b><span>2021</span>
-          </div>
-          <div class="missed__item" title="Being a DIK - Season 1"><b>Being a DIK - Season 1</b><span>2020</span></div>
-          <div class="missed__item" title="LEWDAPOCALYPSE Hentai Evil"><b>LEWDAPOCALYPSE Hentai
-              Evil</b><span>2020</span></div>
-          <div class="missed__item" title="Fear &amp; Hunger"><b>Fear &amp; Hunger</b><span>2019</span></div>
-        </div>
-      </div>
-
       <p class="method__warning"><b>读之前先记住：</b>这是 155,372 款的 archive 快照 + 56,484 款有真实好评率的全量口碑样本，不是“全网 Steam”；小标签是关键词推断，不是 Steam
         用户标签。所有图表都可以点，所有结论都留着口径。</p>
     </section>
@@ -587,6 +528,18 @@
         口碑那个头也训练过，但测试 ROC-AUC 0.58、lift 1.4（PR-AUC 0.321，基准 0.252），区分力太弱，没放到页面上，只在线下记录；长尾头因为逐月曲线被 Steam 限流、样本不足，本轮也不上线。
       </p>
       <div class="model-lab" id="model-lab">
+        <section class="model-observatory" id="model-3d" aria-label="概率核心 3D 场景">
+          <canvas id="model-3d-canvas"></canvas>
+          <div class="model-observatory__hud">
+            <span class="model-observatory__kicker">3D / PROBABILITY CORE</span>
+            <span class="model-observatory__legend">
+              <i class="is-up"></i>正贡献
+              <i class="is-down"></i>负贡献
+            </span>
+          </div>
+          <p class="model-observatory__caption">拖动旋转 · 中心晶体 = 概率 · 周围碎片 = 当前输入的主要驱动</p>
+          <div class="model-observatory__drivers" id="model-3d-drivers"></div>
+        </section>
         <form class="model-form" id="model-form">
           <div class="model-presets" id="model-presets" role="group" aria-label="一键试算场景">
             <span class="model-presets__label">一键试一个场景</span>
@@ -637,11 +590,19 @@
           <b class="model-result__prob" id="model-prob">—</b>
           <div class="model-bar" aria-hidden="true"><i id="model-bar"></i><span id="model-base-mark"></span></div>
           <p class="model-dots__caption" id="model-band">——</p>
+          <div class="model-ladder" id="model-ladder" aria-hidden="true"></div>
           <p class="model-result__verdict" id="model-verdict">等待模型文件…</p>
           <div class="model-heads" id="model-heads"></div>
-          <div class="model-drivers" id="model-drivers"></div>
-          <p class="model-explain" id="model-explain"></p>
-          <dl class="model-result__metrics" id="model-metrics"></dl>
+        </div>
+        <div class="model-bottom">
+          <section class="model-panel">
+            <div class="model-drivers" id="model-drivers"></div>
+            <p class="model-explain" id="model-explain"></p>
+          </section>
+          <section class="model-panel model-panel--metrics">
+            <p class="model-panel__title">模型表现指标 <small>测试集 2,341 款</small></p>
+            <dl class="model-result__metrics" id="model-metrics"></dl>
+          </section>
         </div>
       </div>
       <p class="model-note" id="model-note">模型文件未接通时，本区只显示说明，不显示假概率。</p>
@@ -700,6 +661,7 @@
   <script src="js/model.js"></script>
   <script src="js/three.min.js"></script>
   <script src="js/intro3d.js"></script>
+  <script src="js/model-crystal3d.js"></script>
   <script src="js/lobby.js"></script>
 </body>
 

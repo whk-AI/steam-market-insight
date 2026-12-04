@@ -25,3 +25,18 @@ scripts/cdp_shot.js
 # 归档：旧备份 + 一次性探针/补丁脚本，不进库
 _archive/
 shots/
+
+# 第三方工具与渲染产物（体积大、可重新下载/生成）
+tools/
+renders/
+logs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 数据备份快照
+*.backup-*
+
+# 一次性调试脚本
+scripts/_*.py

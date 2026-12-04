@@ -9,6 +9,7 @@
 | `crawler.js` | 实时榜（正在玩人数）抓取，`npm run crawl` 入口 |
 | `crawl_steam_year.py` | 按年份批量抓商店页/评论基数，产出 `data/` 原始快照 |
 | `fetch_online.py` / `fetch_online.js` | 在线人数快照（TOP10），写入 `data/online.json` |
+| `fetch_new_releases.py` | 新品窗口快照：前 7 个自然日上架的前 10 款，写入 `data/new_releases.json`（走本机代理，不通回退直连） |
 | `fetch_covers.py` | 补齐封面到 `assets/covers/` |
 | `fetch_reviews.py` | 评论样本抓取（Steam appreviews 接口，带 UA 伪装） |
 | `fetch_hf_reviews.py` | 从 HuggingFace 数据集取评论，按 total_reviews 排序取前 2000（旧口径） |
@@ -65,6 +66,7 @@
 | 脚本 | 作用 |
 |---|---|
 | `_cdp_boot.py` | 用 Edge CDP 截首屏遮罩层（不点「进入」） |
+| `_cdp_section.py` | 进入大厅后按选择器截指定区块（09 模型实验室 3D 面板用） |
 | `cdp_shot.py` | CDP 截图通用小工具 |
 | `start-proxy.ps1` / `stop-proxy.ps1` / `start_mihomo.ps1` | 本地代理（抓取 Steam 用）启停 |
 | `run-daily.bat` / `run-daily-hidden.vbs` | 每日抓取任务的计划任务入口 |
